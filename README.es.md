@@ -14,6 +14,8 @@ Guía completa: **https://inematds.github.io/universidade-2030/guia/es/** · Rad
 
 🎬 Video: [Si la IA enseña todo, ¿por qué la universidad no se acaba mañana? El segundo camino para tu familia](https://www.youtube.com/watch?v=PB1t7Lmqeww) (3 min 46 s, en portugués)
 
+🎬 Video: [¿Y cuando el cliente también tenga IA? Por qué te seguirá llamando](https://www.youtube.com/watch?v=ZKEQCc17i40) (3 min 55 s, en portugués)
+
 ## Pídele a tu IA que lo haga contigo
 
 ```

@@ -14,6 +14,8 @@ Full guide: **https://inematds.github.io/universidade-2030/guia/en/** · Career 
 
 🎬 Video: [If AI teaches everything, why won't college end tomorrow? The second path for your family](https://www.youtube.com/watch?v=PB1t7Lmqeww) (3 min 46 s, in Portuguese)
 
+🎬 Video: [What happens when your client has AI too? Why they will still call you](https://www.youtube.com/watch?v=ZKEQCc17i40) (3 min 55 s, in Portuguese)
+
 ## Ask your AI to do it with you
 
 ```

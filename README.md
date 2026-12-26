@@ -14,6 +14,8 @@ Guia completo: **https://inematds.github.io/universidade-2030/guia/** · Raio-X 
 
 🎬 Vídeo: [Se a IA ensina tudo, por que a faculdade não acaba amanhã? O segundo caminho para a sua família](https://www.youtube.com/watch?v=PB1t7Lmqeww) (3 min 46 s)
 
+🎬 Vídeo: [E quando o cliente também tiver IA? Por que ele ainda vai chamar você](https://www.youtube.com/watch?v=ZKEQCc17i40) (3 min 55 s)
+
 ## Peça para a sua IA fazer com você
 
 ```
