@@ -12,6 +12,8 @@ You want your years in college to turn into work, not just a diploma on the wall
 
 Full guide: **https://inematds.github.io/universidade-2030/guia/en/** · Career X-ray: **https://inematds.github.io/universidade-2030/raio-x/?l=en** · Build it from scratch: **[PLAYBOOK.en.md](PLAYBOOK.en.md)**
 
+🎬 Video: [If AI teaches everything, why won't college end tomorrow? The second path for your family](https://www.youtube.com/watch?v=PB1t7Lmqeww) (3 min 46 s, in Portuguese)
+
 ## Ask your AI to do it with you
 
 ```

@@ -12,6 +12,8 @@ Você quer que os anos de faculdade virem trabalho, e não só um diploma na par
 
 Guia completo: **https://inematds.github.io/universidade-2030/guia/** · Raio-X da Profissão: **https://inematds.github.io/universidade-2030/raio-x/** · Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)**
 
+🎬 Vídeo: [Se a IA ensina tudo, por que a faculdade não acaba amanhã? O segundo caminho para a sua família](https://www.youtube.com/watch?v=PB1t7Lmqeww) (3 min 46 s)
+
 ## Peça para a sua IA fazer com você
 
 ```

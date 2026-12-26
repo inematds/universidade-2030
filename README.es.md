@@ -12,6 +12,8 @@ Quieres que los años de universidad se conviertan en trabajo, y no solo en un d
 
 Guía completa: **https://inematds.github.io/universidade-2030/guia/es/** · Radiografía de la Profesión: **https://inematds.github.io/universidade-2030/raio-x/?l=es** · Construir desde cero: **[PLAYBOOK.es.md](PLAYBOOK.es.md)**
 
+🎬 Video: [Si la IA enseña todo, ¿por qué la universidad no se acaba mañana? El segundo camino para tu familia](https://www.youtube.com/watch?v=PB1t7Lmqeww) (3 min 46 s, en portugués)
+
 ## Pídele a tu IA que lo haga contigo
 
 ```
