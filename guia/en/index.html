@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="guia-formato" content="2.1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>University 2030: a degree, but for what job?</title>
+<meta name="description" content="If you start college in 2027, you will graduate around 2030. See what may disappear from your profession and build a second path without dropping out. Free.">
+<meta property="og:title" content="You graduate in 2030. Will the job still be there?">
+<meta property="og:description" content="Take an X-ray of your profession and build your second path. Free at inema.club.">
+<meta property="og:image" content="https://inematds.github.io/universidade-2030/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/universidade-2030/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/universidade-2030/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/universidade-2030/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  /* mapa "O que gasta IA" (#custos, D40): no celular cada etapa vira um bloco, para a variável aparecer sem arrastar */
+  #custos .tres-c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0}
+  #custos code{overflow-wrap:anywhere}#custos table{width:100%;border-collapse:collapse}
+  @media(max-width:820px){#custos .tres-c{grid-template-columns:1fr}}
+  @media(max-width:540px){#custos table{min-width:0;display:block}#custos tbody,#custos thead{display:block}#custos tr:first-child{display:none}
+    #custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos td{display:block;padding:1px 0;border:0}#custos td:first-child{font-family:Sora;font-weight:800}}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+
+/* ===== formato 2.1: soma ao CSS do modelo v2.0. A quantidade de partes é a do projeto ===== */
+:root{--okbg:#10231f}
+body.light{--okbg:#e3f5f0}
+.pular{position:absolute;left:-999px}.pular:focus{left:12px;top:12px;z-index:20;background:var(--fill);color:var(--tinta);padding:10px 16px;border-radius:10px}
+.h2b{margin-top:44px}
+[hidden]:not([hidden=until-found]){display:none!important}
+h4,h5{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.2;letter-spacing:-.01em}
+
+/* mapa: 4 portas */
+.mapa{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:30px}
+.mp{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;color:var(--txt);text-decoration:none;padding-bottom:18px;transition:border-color .2s}
+.mp:hover{border-color:var(--amb)}
+.mp img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin-bottom:6px}
+.mp>span,.mp>b{margin:0 16px}
+.mp-n{font:600 .9rem Sora,sans-serif;color:var(--amb-t)}
+.mp b{font:800 1.1rem/1.25 Sora,sans-serif;letter-spacing:-.01em}
+.mp-d{color:var(--mut);font-size:.95rem;line-height:1.5}
+
+/* trilha presa no topo enquanto se lê os níveis */
+.trilha{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(88px,1fr);overflow-x:auto;scrollbar-width:none;gap:8px;position:sticky;top:0;z-index:6;background:var(--bg);padding:14px 0 10px;margin:30px 0 34px}
+.trilha a{border-top:4px solid var(--line);padding:9px 0;min-height:44px;color:var(--mut);text-decoration:none;font:600 .95rem/1.3 Sora,sans-serif}
+.trilha a.visto{border-color:var(--dash)}
+.trilha a[aria-current]{border-color:var(--fill);color:var(--txt);font-weight:800}
+.trilha a:hover{color:var(--txt)}
+
+.parte{scroll-margin-top:84px}
+.parte+.parte{margin-top:72px}
+.js .parte+.parte{margin-top:0}
+.p-tit{font-size:clamp(1.7rem,4vw,2.6rem);font-weight:800;text-wrap:balance;max-width:18em}
+.p-tit:focus{outline:none}
+.resposta{font-size:clamp(1.15rem,1.9vw,1.35rem);line-height:1.5;max-width:36em;margin:16px 0 34px}
+.resposta b{color:var(--amb-t)}
+body.light .resposta b{background:linear-gradient(transparent 62%,#FACC15 62%)}
+.parte h4{font-size:clamp(1.15rem,2.1vw,1.4rem);font-weight:800}
+
+/* o desenho em que a pessoa mexe */
+.lab{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,28px)}
+.lab h4{margin-bottom:18px}
+.op-t{font:600 .95rem Sora,sans-serif;margin-bottom:8px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.ops button,.chave{font:600 1rem/1.3 Inter,sans-serif;color:var(--txt);background:var(--card);border:1px solid var(--dash);border-radius:10px;padding:10px 15px;min-height:46px;cursor:pointer;text-align:left}
+.ops button:hover,.chave:hover{border-color:var(--amb)}
+.ops button[aria-pressed=true]{border-color:var(--amb);box-shadow:inset 0 0 0 1px var(--amb)}
+body.light .ops button[aria-pressed=true]{background:var(--dica)}
+.chave{display:inline-flex;align-items:center;gap:12px;margin-top:14px}
+.chave i{flex:none;width:46px;height:26px;border-radius:99px;background:var(--dash);position:relative;transition:background .2s}
+.chave i::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}
+.chave[aria-pressed=true] i{background:var(--ok)}
+.chave[aria-pressed=true] i::after{transform:translateX(20px)}
+[data-conta][aria-pressed=true] i{background:var(--bad)}
+.chaves{display:flex;flex-wrap:wrap;gap:8px}.chaves .chave{margin:0}
+.cx,.lugar{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0;transition:border-color .25s,background .25s}
+.cx h5,.lugar h5{font-size:1rem;margin-bottom:10px}
+.cx small{display:block;color:var(--mut);font-size:.95rem;line-height:1.5;margin-top:8px}
+.moral{margin-top:18px;font-weight:600;font-size:1.08rem;min-height:3.2em;max-width:40em}
+.mini{color:var(--mut);font-size:.93rem;margin-top:16px}
+
+.dois{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.lugar ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.lugar li{border:1px solid var(--line);border-radius:10px;padding:10px 13px;transition:opacity .25s}
+.lugar.com li{border-color:var(--ok);background:var(--okbg)}
+.fechada .emp{border-color:var(--bad);background:var(--badbg)}
+.fechada .emp li{text-decoration:line-through;color:var(--mut);border-style:dashed}
+.fechada .emp h5::after{content:" · " attr(data-fechada);color:var(--bad)}
+
+.cena{display:grid;grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr);margin-top:20px}
+.arq{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;border:1px solid var(--line);border-radius:10px;padding:10px 13px;font:500 .95rem/1.4 "JetBrains Mono",monospace;color:var(--mut)}
+.arq+.arq{margin-top:8px}
+.arq span{font:600 .93rem/1.4 Inter,sans-serif}
+.arq.lido{border-color:var(--ok);background:var(--okbg);color:var(--txt)}.arq.lido span{color:var(--ok)}
+.arq.sumiu{border-style:dashed}
+.fio{display:grid;place-items:center}
+.fio i{display:block;width:100%;height:4px;background:var(--ok)}
+.corta .fio i{background:repeating-linear-gradient(90deg,var(--bad) 0 8px,transparent 8px 16px)}
+.fala{border:1px solid var(--ok);background:var(--okbg);border-radius:12px;padding:13px 15px}
+.corta .fala{border-color:var(--bad);background:var(--badbg)}
+
+.rota{display:grid;grid-template-columns:minmax(0,.7fr) 64px minmax(0,1.15fr) minmax(0,1.15fr);margin-top:20px}
+.rota .roda{border-color:var(--ok);background:var(--okbg)}
+.rota .criou{margin-left:14px;border-style:dashed}
+.rota .criou.igual{border-style:solid;border-color:var(--ok);background:var(--okbg)}
+.gr{font:800 1.2rem/1.25 Sora,sans-serif}
+.fichinha{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:22px 0 0}
+.fichinha dt{font:600 .95rem Sora,sans-serif;color:var(--mut)}
+.fichinha dd{margin:4px 0 0;font-weight:500}
+
+.fila{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.fila li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:4px;align-content:start;min-height:92px}
+.fila b{font:800 1rem Sora,sans-serif}
+.fila .sim{border-color:var(--ok);background:var(--okbg)}
+.fila .nao{border-color:var(--bad);background:var(--badbg)}
+.fila .pula{border-style:dashed;color:var(--mut)}
+
+/* faça */
+.faca-t{margin:48px 0 16px}
+.faz{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.faz li{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faz li>div{padding:16px 18px;min-width:0}
+.faz li>div+div{border-left:1px solid var(--line)}
+.faz h5{font-size:.95rem;font-weight:600;color:var(--mut);margin-bottom:6px;letter-spacing:0}
+.faz li>div:first-child h5{color:var(--amb-t)}
+main code{font-size:.88em;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:.1em .4em;overflow-wrap:anywhere;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+.quiz{margin-top:48px}
+.quiz>p{margin:10px 0 14px;max-width:42em}
+.quiz .dito{margin:12px 0 0;min-height:1.6em;font-weight:600}
+.quiz [data-r=certo]{border-color:var(--ok);background:var(--okbg)}
+.quiz [data-r=errado]{border-color:var(--bad);background:var(--badbg)}
+
+.fundo{margin-top:40px}
+.fundo h4{margin-bottom:12px}
+.fundo details,.dobras details{border-top:1px solid var(--line)}
+.fundo details:last-child{border-bottom:1px solid var(--line)}
+.dobras{margin-top:34px}
+.fundo summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 2px;min-height:48px;font:600 1.02rem/1.35 Sora,sans-serif}
+.fundo summary::-webkit-details-marker{display:none}
+.fundo summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+.fundo details[open] summary::after{content:"\2212"}
+.fundo details>p{padding:0 2px 18px;max-width:44em}
+.fundo .tabela-wrap,.lado .tabela-wrap{margin:4px 0 16px}
+.fundo .tabela{min-width:0}
+.dobras details>p,.dobras details>.duas{margin:0 0 20px;padding:0 2px;color:var(--txt);max-width:none}
+.dobras details[id]{scroll-margin-top:20px}
+.guarde{margin-top:26px;border:2px solid var(--fill);border-radius:14px;padding:18px 22px;font:600 clamp(1.1rem,2vw,1.3rem)/1.4 Sora,sans-serif}
+.guarde span{display:block;font-size:.95rem;color:var(--amb-t);margin-bottom:4px}
+.passa{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.lado{margin-top:76px}.lado h3{font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800;margin-bottom:16px}
+.questao{margin-top:0;padding-top:24px;border-top:1px solid var(--line)}
+.questao .q-tit{font-size:1.25rem;margin-bottom:14px}
+
+@media(max-width:900px){
+  .mapa{grid-template-columns:1fr 1fr}
+  .faz li{grid-template-columns:1fr}
+  .faz li>div+div{border-left:0;border-top:1px solid var(--line)}
+  .faz li>div{padding:13px 18px}
+}
+@media(max-width:680px){
+  .mapa{grid-template-columns:1fr;gap:12px}
+  .mp{display:grid;grid-template-columns:112px minmax(0,1fr);grid-template-rows:auto auto 1fr;gap:4px 14px;padding:0}
+  .mp img{grid-row:1/4;height:100%;aspect-ratio:auto;margin:0}
+  .mp>span,.mp>b{margin:0 14px 0 0}.mp-n{padding-top:14px}.mp-d{padding-bottom:14px}
+  .cena,.rota{grid-template-columns:1fr}
+  .fio{height:30px}.fio i{width:4px;height:100%}
+  .corta .fio i{background:repeating-linear-gradient(0deg,var(--bad) 0 8px,transparent 8px 16px)}
+  .rota .criou{margin:10px 0 0}
+  .dois{grid-template-columns:1fr}
+  .fichinha{grid-template-columns:1fr;gap:12px}
+  .fila{grid-template-columns:1fr;gap:8px}.fila li{grid-template-columns:84px minmax(0,1fr);min-height:0}
+  .trilha a{font-size:.875rem}
+  .ops button{flex:1 1 auto}
+  .passa .btn{flex:1 1 100%}
+}
+@media(max-width:400px){.trilha{gap:5px}.trilha a{font-size:.8125rem;letter-spacing:-.02em}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.parte[hidden]{display:block!important}.trilha,.passa{display:none}}
+.antes{margin:0 0 16px;max-width:46em;color:var(--mut)}.antes b{color:var(--txt)}
+@media(max-width:640px){.tabela.empilha{min-width:0;display:block}.empilha thead{display:none}.empilha tbody,.empilha tr,.empilha th,.empilha td{display:block}
+.empilha tr{padding:14px 16px;border-top:1px solid var(--line)}.empilha tr:first-child{border-top:0}.tabela.empilha th{border:0;padding:0 0 6px;font:800 1.1rem Sora,sans-serif}.tabela.empilha td{border:0;padding:3px 0}
+.empilha td::before{content:attr(data-c) ": ";color:var(--mut)}.lado .tabela-wrap::before{display:none}.lado .tabela-wrap{background:none}}
+.bloco.questao,.bloco.questao:first-of-type{padding:24px;border:1px solid var(--line)}
+#comecar>.antes{margin:18px 0 0;max-width:40em}
+@media(max-width:480px){.bloco.questao,.bloco.questao:first-of-type{padding:18px}}
+
+/* ===== v2.1 (25/12/2026): cor de sempre: preto e amarelo; quem traz cor são as imagens ===== */
+body{--cor:var(--amb-t);--corf:var(--fill)}
+.mp-n{color:var(--cor)}.mp:hover{border-color:var(--corf)}
+.trilha a.cor1,.trilha a.cor2,.trilha a.cor3,.trilha a.cor4{border-top-width:5px}
+.trilha a[aria-current]{border-color:var(--corf);color:var(--cor)}
+.p-topo{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,4vw,48px);align-items:center;margin-bottom:34px}
+.p-topo figure{margin:0}.p-topo img{display:block;width:100%;height:auto;border-radius:16px}
+.p-topo .resposta{margin-bottom:0}
+.parte .resposta b{color:var(--cor)}body.light .parte .resposta b{background:none}
+.lab .ops button[aria-pressed=true]{border-color:var(--corf);box-shadow:inset 0 0 0 1px var(--corf)}
+.faca-cab{margin:64px 0 18px;padding-top:44px;border-top:1px solid var(--line)}
+.faca-cab .kicker{color:var(--cor);border-color:var(--corf)}
+.faca-cab .faca-t{margin:0;font-size:clamp(1.5rem,3.2vw,2.1rem);text-wrap:balance}
+.faz li>div:first-child h5{color:var(--cor)}
+.parte .guarde{border-color:var(--corf)}.parte .guarde span{color:var(--cor)}
+.lado tr[class^=cor] th{color:var(--cor)}
+#passos .passos{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}
+#passos .passo{display:flex;flex-direction:column}#passos .passo .porque{margin-bottom:16px}
+#passos .passo .ir{margin-top:auto;align-self:flex-start;font:600 1rem Sora,sans-serif;color:var(--cor);text-underline-offset:4px;min-height:44px;display:flex;align-items:center}
+.onde{margin-top:24px}
+@media(max-width:900px){.p-topo{grid-template-columns:1fr}#passos .passos{grid-template-columns:1fr}}
+@media(max-width:680px){.faca-cab{margin-top:44px;padding-top:32px}}
+
+.q-foto{display:block;width:calc(100% + 48px);max-width:none;height:auto;aspect-ratio:16/8;object-fit:cover;margin:-24px -24px 22px;border-radius:13px 13px 0 0}
+.kit-foto{margin:0 0 34px}.kit-foto img{display:block;width:100%;height:auto;aspect-ratio:16/7;object-fit:cover;border-radius:16px}
+@media(max-width:480px){.q-foto{width:calc(100% + 36px);margin:-18px -18px 18px}}
+
+.faca-cab{scroll-margin-top:64px}
+@media(max-width:900px){.topo .menu{display:flex;order:9;flex:1 0 100%;flex-wrap:nowrap;overflow-x:auto;gap:8px;padding:2px 0 10px;scrollbar-width:none}
+.topo .menu a{white-space:nowrap;border:1px solid var(--line);border-radius:99px;padding:9px 14px;color:var(--txt)}}
+@media(max-width:540px){#custos td[data-c]::before{content:attr(data-c) ": ";color:var(--mut)}#custos td{color:var(--txt)}}
+
+.sub+.parte .p-topo{margin-top:34px}
+/* desenho pronto: .ops[data-grupo] com botões data-ver, e um [data-caso] para cada combinação */
+.lab [data-grupo]+[data-grupo]{margin-top:10px}.lab [data-caso]{margin-top:18px}.lab [data-caso] p{margin:8px 0 0;max-width:42em}
+
+/* só as peças deste guia */
+.marcao .nm{font-size:clamp(1.6rem,3.4vw,2.45rem)}
+.questao .q-img{max-width:620px;margin:18px 0}
+#importantes h2{margin-bottom:28px}
+@media(max-width:640px){.tabela-wrap:has(.empilha){background:none}.tabela-wrap:has(.empilha)::before{display:none}}
+.parte .tabela-wrap,.lado .tabela-wrap{margin:18px 0}.lado h3{margin-top:38px}
+.doze{margin:22px 0}.doze summary{cursor:pointer;font-weight:700;min-height:44px}.doze li{margin:8px 0}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Skip to content</a>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🎓 University 2030</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Sections"><a href="#quem">Where to start</a><a href="#passos">How to do it</a><a href="#jeitos">3 parts</a><a href="#custos">How much it costs</a><a href="#comecar">Get the kit</a></nav>
+  <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">University 2030</span> <span class="esp">A degree, but in which career?</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">You graduate in 2030.</span> <span class="l">Will your job exist?</span> <span class="l">Build two paths.</span></span>
+</h1>
+<p class="lead">If you start college in 2027, you'll spend four or five years studying for a job that artificial intelligence changes every month. This guide shows what could disappear from your profession, why a degree still matters, and how to build a second path without dropping out.</p>
+</div>
+<figure class="f2"><img alt="University 2030 banner: a graduation cap left behind on an empty office chair" height="788" src="../assets/banner-en.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copy the prompt and start</a>
+<a class="btn ghost" href="../../raio-x/?l=en">Get your career X-ray</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free, in your browser, no sign-up. You don't need to code.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>15 majors already filled in, and you can type in your own.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Every prediction has a name and a date. Opinions are labeled as opinions.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="Graduation cap on a table, with an open computer behind it" height="733" src="../assets/hero.jpg" width="1100"/></figure>
+</div></header>
+
+<main id="conteudo">
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">What this kit is for</p>
+<p class="frase"><strong>You want your college years to turn into work, not just a diploma on the wall.</strong> This free kit helps you decide without rushing. It includes:</p>
+<ul class="tres-j">
+<li>the Career X-ray: you see, task by task, what clients already handle with AI and what still takes people;</li>
+<li>the second path: 90-day projects to do alongside your studies;</li>
+<li>the questions to ask a college before you enroll.</li>
+</ul>
+<p class="mut">No one knows the date when each career will change. What you can do is look at the tasks, one by one, and not bet everything on a single answer.</p>
+<p class="analogia"><b>Like in everyday life:</b> someone going on a trip checks the forecast and packs an umbrella. They don't cancel the trip.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Where to start</p>
+<h2>Pick the line that sounds like you</h2>
+<p class="sub">There are 3 parts. Each one answers a different question.</p>
+<div class="mapa">
+<a class="mp" href="#parte-1"><img alt="Young person in a green T-shirt, at home" height="507" loading="lazy" src="../assets/quem-1.jpg" width="760"><span class="mp-n">1 · College and the clock</span><b>“Why study for five years?”</b><span class="mp-d">You're choosing a major, or helping your child choose one.</span></a>
+<a class="mp" href="#parte-2"><img alt="Woman in a white T-shirt, at home" height="507" loading="lazy" src="../assets/quem-2.jpg" width="760"><span class="mp-n">2 · The two speeds</span><b>“Is college still worth paying for?”</b><span class="mp-d">You want the degree and a plan to go with it.</span></a>
+<a class="mp" href="#parte-3"><img alt="Woman in a black blazer, at the office" height="507" loading="lazy" src="../assets/quem-3.jpg" width="760"><span class="mp-n">3 · The client with AI</span><b>“What if clients stop calling me?”</b><span class="mp-d">You already work in the field and can feel things changing.</span></a>
+</div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Graduating in 2030: college, the AI clock, who holds on, the other path, the client, your X-ray" height="788" loading="lazy" src="../assets/banner-grade-en.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">How to do it</p>
+<h2>From fear of choosing wrong to a 90-day plan, in 3 steps</h2>
+<p class="sub">The X-ray does the math. You know your life, so you decide.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Break the job into tasks</h3></header>
+<div class="quem"><span class="tag">You</span><p>Choose the major and adjust the list.</p></div><div class="quem"><span class="tag prog">The program</span><p>Shows what could leave your hands.</p></div>
+<p class="porque"><span>Why</span> A whole profession doesn't vanish. Tasks do, and the first job is usually made of them.</p>
+<a class="ir" href="#parte-1">Do it now: break the job into tasks</a></article>
+<article class="passo">
+<header><span class="n">2</span><h3>Build the second path</h3></header>
+<div class="quem"><span class="tag">You</span><p>Say how far along you are with AI.</p></div><div class="quem"><span class="tag ia">The AI</span><p>Splits a real project into 12 weeks.</p></div>
+<p class="porque"><span>Why</span> The degree opens the door. The project shows what you can do.</p>
+<a class="ir" href="#parte-2">Do it now: build the second path</a></article>
+<article class="passo">
+<header><span class="n">3</span><h3>Test it with a real client</h3></header>
+<div class="quem"><span class="tag">You</span><p>Ask someone what they already handle on their own with AI.</p></div>
+<p class="porque"><span>Why</span> Whoever pays for your work decides whether your profession goes on.</p>
+<a class="ir" href="#parte-3">Do it now: listen to the client</a></article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">The 3 parts</p>
+<h2>College, speed, and the client</h2>
+<p class="sub">Start with the one that bothers you most today.</p>
+<nav class="trilha" aria-label="The 3 parts"><a href="#parte-1">1. College and the clock</a><a href="#parte-2">2. The two speeds</a><a href="#parte-3">3. The client with AI</a></nav>
+
+<article class="parte" id="parte-1" aria-labelledby="p1h">
+<div class="p-topo"><div>
+<h3 class="p-tit" id="p1h">Can you train for a job that has already changed?</h3>
+<p class="resposta">You can, and the catch is time. A degree takes four or five years, and AI changes in months. <b>The biggest risk is the first job</b>, because companies tend to automate the intern's work first. In the United States, employment of 22- to 25-year-olds fell 4.2% in one year in the jobs most exposed to AI and 1.3% in the least exposed. The study shows the two things go together, not that one caused the other.</p>
+</div><figure><img alt="Hourglass with blue sand almost run out, next to a stack of books with a graduation cap on top" height="505" loading="lazy" src="../assets/parte-1.jpg" width="900"></figure></div>
+<div class="lab">
+<h4>You start college in 2027. What might have changed by the year you graduate?</h4>
+<div class="ops" data-grupo role="group" aria-label="Year"><button type="button" data-ver="27">2027</button><button type="button" data-ver="28">2028</button><button type="button" data-ver="30">2030</button><button type="button" data-ver="32">2032</button></div>
+<div aria-live="polite">
+<div class="cx" data-caso="27"><h5>You: first year</h5><p>AI already does long tasks, with someone checking the work.</p></div>
+<div class="cx" data-caso="28"><h5>You: second year</h5><p>Jack Clark, cofounder of Anthropic, made a forecast in May 2026: about a 60% chance that an AI will train its own successor by the end of 2028.</p></div>
+<div class="cx" data-caso="30"><h5>You: graduate of a four-year program</h5><p>Our scenario: some office work already gets done without beginners. Entry-level jobs ask for something else.</p></div>
+<div class="cx" data-caso="32"><h5>You: fresh out of a five-year program</h5><p>Our scenario: the job market has reshuffled, and people with only a degree compete with people who have already shown their work.</p></div>
+</div>
+</div>
+<div class="faca-cab"><p class="kicker">How to do it</p>
+<h4 class="faca-t">Your profession broken down into tasks</h4></div>
+<ol class="faz">
+<li><div><h5>You do</h5><p>Open the <a href="../../raio-x/?l=en">Career X-ray</a> and choose your program.</p></div><div><h5>You see</h5><p><code>Tasks that could leave your hands: 2 of 5.</code></p></div><div><h5>If it goes wrong</h5><p>Your program isn't there? Choose “Other” and type in five tasks.</p></div></li>
+<li><div><h5>You adjust</h5><p>Show the list to someone who works in the field and fix it.</p></div><div><h5>You see</h5><p>A list that looks more like real life.</p></div><div><h5>If it goes wrong</h5><p>Don't know anyone? Ask a professor or a graduate of the program.</p></div></li>
+</ol>
+<div class="quiz"><h4>Check that it's clear</h4>
+<p>Lia wants to study law. The X-ray says 2 of 5 tasks may leave her hands. What should she do?</p>
+<div class="ops"><button type="button" data-q="Three tasks remain, and to practice law, you legally need the degree and the Brazilian bar exam (OAB).">Give up on law school</button><button type="button" data-q="ok|Right. She stays in the program and starts early on practicing what still needs people.">Get practice in what still needs people</button><button type="button" data-q="The routine changes anyway, and a first job is made of routine work.">Ignore it, because there will always be lawyers</button></div>
+<p class="dito" aria-live="polite"></p></div>
+<div class="fundo"><h4>Go deeper</h4>
+<details><summary>What did only college use to offer that AI now offers too?</summary><div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>What only college had</th><th>What changed</th></tr></thead><tbody>
+<tr><th>Access to knowledge</th><td data-c="What changed">it's open to almost everyone</td></tr>
+<tr><th>Expert teacher</th><td data-c="What changed">there's an AI tutor at any hour</td></tr>
+<tr><th>Job training</th><td data-c="What changed">machines already do part of what it teaches</td></tr>
+<tr><th>Scientific research</th><td data-c="What changed">agents (AIs that carry out the task, not just answer) help with research</td></tr>
+<tr><th>Degree</th><td data-c="What changed">more and more, you're asked to prove your skills in practice</td></tr>
+</tbody></table></div><p>Labs, campus life, experimental research, professional licensing, and connections are still things college offers.</p></details>
+<details><summary>If no one hires beginners, who becomes an expert?</summary><p>A career climbs from intern to junior, mid-level, senior, and expert. Without the first step, there aren't enough people for the top ones. It's a problem for companies too, and colleges can take on that hands-on practice. In Brazil, an early study by FGV already points to about a 5% lower chance of employment for people ages 18 to 29 in the jobs most exposed to AI.</p></details>
+<details><summary>What have universities already changed?</summary><p>Since the second half of 2025, <b>Sydney</b> has separated secure in-person exams from open assignments, where AI is allowed. At <b>NYU</b>, an AI examiner gives oral exams by voice, and the professor reviews them. In <b>Brazil</b>, the Ministry of Education (MEC) approved rules for AI in education in November 2026, giving institutions 12 months to comply. <b>Unicamp</b> launches a degree in AI and data science in 2027.</p></details>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> it's like buying clothes for a child to wear four years from now. You're more likely to get it right if you buy them roomy.</p>
+<p class="guarde"><span>Remember this</span> Choose your program by the tasks that still need people, not by the name of the profession.</p>
+</article>
+
+<article class="parte" id="parte-2" aria-labelledby="p2h">
+<div class="p-topo"><div>
+<h3 class="p-tit" id="p2h">If AI can teach everything, why won't college end tomorrow?</h3>
+<p class="resposta">Because technology changes in months, while laws, families and the job market take years. In Brazil, unemployment is 3.0% for college graduates, compared with 5.8% for people who stopped at high school. So the answer isn't to swap one for the other: <b>it's to do both at the same time</b>, the degree and your own path with real projects.</p>
+</div><figure><img alt="An old steam locomotive and a modern train, side by side on two tracks" height="505" loading="lazy" src="../assets/parte-2.jpg" width="900"></figure></div>
+<div class="lab">
+<h4>Two 18-year-olds start out in 2027. See each path</h4>
+<div class="ops" data-grupo role="group" aria-label="The path"><button type="button" data-ver="so">College only</button><button type="button" data-ver="ia">AI and projects only</button><button type="button" data-ver="dois">Both together</button></div>
+<div class="ops" data-grupo role="group" aria-label="What to look at"><button type="button" data-ver="ganha">What you gain</button><button type="button" data-ver="perde">What you risk</button></div>
+<div aria-live="polite">
+<div class="cx" data-caso="so+ganha"><h5>A degree, friends and time to mature</h5><p>And the right to work in professions protected by law.</p></div>
+<div class="cx" data-caso="so+perde"><h5>Reaching 2030 with nothing to show</h5><p>The first job asks for experience your courses didn't give you.</p></div>
+<div class="cx" data-caso="ia+ganha"><h5>Four years of practice</h5><p>You could have clients and working systems. It takes discipline, maturity and guidance.</p></div>
+<div class="cx" data-caso="ia+perde"><h5>Running into the law</h5><p>Without a degree, you can't be a doctor, engineer or psychologist. Many people can't stick with this path on their own.</p></div>
+<div class="cx" data-caso="dois+ganha"><h5>The degree and proof you can do the work</h5><p>Your family can relax, and you try out the profession before you graduate.</p></div>
+<div class="cx" data-caso="dois+perde"><h5>Burnout</h5><p>Start with a few hours a week and one project at a time.</p></div>
+</div>
+</div>
+<div class="faca-cab"><p class="kicker">How to do it</p>
+<h4 class="faca-t">The second path, in 90-day projects</h4></div>
+<ol class="faz">
+<li><div><h5>You do</h5><p>In the <a href="../../raio-x/?l=en">X-ray</a>, choose your step, from “I do everything by hand” to “AI takes care of it and calls me.”</p></div><div><h5>You get</h5><p>A 90-day project and a way to prove what you learned.</p></div><div><h5>If it goes wrong</h5><p>Torn between two steps? Stay on the lower one.</p></div></li>
+<li><div><h5>You ask the AI</h5><p>At the end of the X-ray, tap “Copy the summary” and paste it into ChatGPT, Claude or Gemini.</p></div><div><h5>You get</h5><p>A 12-week plan, with something to deliver each week.</p></div><div><h5>If it goes wrong</h5><p>Too much? Ask for half. It's better to finish something small.</p></div></li>
+</ol>
+<div class="quiz"><h4>Check that it's clear</h4>
+<p>Davi is studying engineering and already makes money with AI systems. Should Davi take a break from college?</p>
+<div class="ops"><button type="button" data-q="To sign off on a project as an engineer, the law requires a degree and a license.">Yes, the degree is useless now</button><button type="button" data-q="ok|Right. The two add up, and the decision depends on Davi's life, not on a prediction.">Weigh it calmly, because the two add up</button><button type="button" data-q="The projects are what will show what Davi knows.">No, and Davi should stop the projects</button></div>
+<p class="dito" aria-live="polite"></p></div>
+<div class="fundo"><h4>Go deeper</h4>
+<details><summary>What does each path give you?</summary><div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>In college</th><th>On the second path</th></tr></thead><tbody>
+<tr><th>Academic knowledge</th><td data-c="On the second path">immediate use</td></tr>
+<tr><th>Degree</th><td data-c="On the second path">something finished to show</td></tr>
+<tr><th>Professors</th><td data-c="On the second path">experienced people and AI</td></tr>
+<tr><th>Semesters</th><td data-c="On the second path">weekly deliverables</td></tr>
+<tr><th>Assignments for a grade</th><td data-c="On the second path">a project for a real person</td></tr>
+<tr><th>Classmates</th><td data-c="On the second path">clients and people in the field</td></tr>
+</tbody></table></div></details>
+<details><summary>What keeps the university in place?</summary><div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Who keeps it there</th><th>Why</th></tr></thead><tbody>
+<tr><th>Government and professional boards</th><td data-c="Why">professional licenses, curriculum rules and civil service exams require a degree</td></tr>
+<tr><th>Professors</th><td data-c="Why">change affects their careers, authority and income</td></tr>
+<tr><th>Parents</th><td data-c="Why">a degree still means achievement, security and pride</td></tr>
+<tr><th>Young people themselves</th><td data-c="Why">they want friends, dating, freedom and time to grow up</td></tr>
+<tr><th>People who make a living from it</th><td data-c="Why">the town's schools, rentals, transportation and businesses</td></tr>
+</tbody></table></div><p>The slowness, which looks like a flaw, is also part of what it offers.</p></details>
+<details><summary>The numbers on college degrees in Brazil</summary><div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>The number</th><th>For the degree</th><th>Against the illusion</th></tr></thead><tbody>
+<tr><th>Unemployment</th><td data-c="For the degree">3.0% with college, 5.8% with high school</td><td data-c="Against the illusion">11.1% for ages 18 to 24</td></tr>
+<tr><th>Pay</th><td data-c="For the degree">on average, more than double that of high school graduates (OECD, 2026)</td><td data-c="Against the illusion">the advantage fell from 152% in 2012 to 126% in 2024 (FGV, a different measure)</td></tr>
+<tr><th>Jobs</th><td data-c="For the degree">6 in 10 are in college-level jobs</td><td data-c="Against the illusion">39.4% are in jobs that usually don't require a degree (2022 data)</td></tr>
+<tr><th>Finishing</th><td data-c="For the degree">10.6 million students enrolled, a record</td><td data-c="Against the illusion">65% dropped out at private schools and 54% at public ones (students who started from 2016 to 2025)</td></tr>
+</tbody></table></div><p>These are averages, and they vary a lot by major. Dates and sources are in the <a href="https://github.com/inematds/universidade-2030/blob/main/fichas/en/FONTES.md" target="_blank" rel="noopener">source sheet</a>.</p></details>
+<details><summary>What would a university built for 2030 look like?</summary><div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Today</th><th>What we imagine</th></tr></thead><tbody>
+<tr><th>Four- to six-year program</th><td data-c="What we imagine">ongoing education, in modules</td></tr>
+<tr><th>Fixed course sequence</th><td data-c="What we imagine">a curriculum that changes with the student</td></tr>
+<tr><th>Professors deliver information</th><td data-c="What we imagine">professors guide investigations</td></tr>
+<tr><th>Assignments for a grade</th><td data-c="What we imagine">a real problem solved</td></tr>
+<tr><th>Exams every so often</th><td data-c="What we imagine">constantly showing what you know</td></tr>
+<tr><th>Senior thesis</th><td data-c="What we imagine">a working project</td></tr>
+<tr><th>Just a degree</th><td data-c="What we imagine">a degree and a portfolio that can be checked</td></tr>
+<tr><th>Training for a job</th><td data-c="What we imagine">training for independence</td></tr>
+<tr><th>Computer lab</th><td data-c="What we imagine">an agent and robotics lab</td></tr>
+<tr><th>Tuition until graduation</th><td data-c="What we imagine">lifelong learning</td></tr>
+</tbody></table></div></details>
+<details><summary>What comes after the last step?</summary><p>The X-ray goes up to AL5, where AI handles it and calls you. INEMA is working with the idea of two more: at <b>AL6</b>, AI suggests improvements to its own work; at <b>AL7</b>, it makes the improvement and proves it worked. A person is still the one who gives the orders and the one who can stop it.</p></details>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> it's like getting your driver's license and starting to drive right away with someone experienced beside you.</p>
+<p class="guarde"><span>Remember this</span> The degree opens the door. What you've built makes people ask you to stay.</p>
+</article>
+
+<article class="parte" id="parte-3" aria-labelledby="p3h">
+<div class="p-topo"><div>
+<h3 class="p-tit" id="p3h">What if clients solve it themselves, with their own AI?</h3>
+<p class="resposta">Then the profession stays on the books, but the income shrinks. People who hire an architect want the house, and people who hire an accountant want to sleep at night. <b>Clients buy the result.</b> In health care, this has already started: in the United States, 32% of adults used AI for health information in the past year, and 41% of them wanted to learn more before deciding whether to see a professional.</p>
+</div><figure><img alt="Lit-up phone on a waiting room counter with empty chairs" height="505" loading="lazy" src="../assets/parte-3.jpg" width="900"></figure></div>
+<div class="lab">
+<h4>There are 100,000 professionals, and AI lets each one serve 5 times more people. How many does the market need?</h4>
+<div class="ops" data-grupo role="group" aria-label="Demand"><button type="button" data-ver="igual">Demand stays the same</button><button type="button" data-ver="dobra">Demand doubles</button><button type="button" data-ver="cinco">Demand grows 5 times</button></div>
+<div aria-live="polite">
+<div class="cx" data-caso="igual"><h5>The market needs 20,000</h5><p>The licensing board exists, the degree counts, the college opens new classes. There are no clients for 80,000.</p></div>
+<div class="cx" data-caso="dobra"><h5>The market needs 40,000</h5><p>The lower price brings in new people, but still not enough.</p></div>
+<div class="cx" data-caso="cinco"><h5>No one is left over</h5><p>This happens when many people who could never afford it start buying.</p></div>
+</div>
+<p class="mut">This is an example calculation, not a forecast. Run it with your own numbers in the <a href="../../raio-x/?l=en#contas">X-ray</a>.</p>
+</div>
+<div class="faca-cab"><p class="kicker">How to do it</p>
+<h4 class="faca-t">The answer from those who pay</h4></div>
+<ol class="faz">
+<li><div><h5>You ask</h5><p>Ask three clients or people you know: “What do you now handle with AI that you used to pay someone to do?”</p></div><div><h5>What shows up</h5><p>A list of what lost value and what people are still afraid to do alone.</p></div><div><h5>If it goes wrong</h5><p>If they say “nothing,” ask what they tried that didn't work.</p></div></li>
+<li><div><h5>You change your offer</h5><p>Quickly deliver what AI does, and charge for checking, deciding, and answering for the result.</p></div><div><h5>What shows up</h5><p>A service that clients understand and their AI doesn't take over.</p></div><div><h5>If it goes wrong</h5><p>If someone only wants the cheapest option, don't compete with the machine on price.</p></div></li>
+</ol>
+<div class="quiz"><h4>Check that it's clear</h4>
+<p>A client comes to a nutritionist with a diet that AI put together. What does the professional offer?</p>
+<div class="ops"><button type="button" data-q="The client can get another list for free.">A similar, cheaper diet</button><button type="button" data-q="ok|Right. Lab tests, risk, adjustments, and responsibility are what the list doesn't bring.">Check it against lab tests and follow up</button><button type="button" data-q="The client already uses it. Banning it only makes them hide it.">Tell the client to stop using AI</button></div>
+<p class="dito" aria-live="polite"></p></div>
+<div class="fundo"><h4>Dig deeper</h4>
+<details><summary>What are the four forces acting together?</summary><div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Force</th><th>What it causes</th></tr></thead><tbody>
+<tr><th>Companies automate</th><td data-c="What it causes">fewer jobs for the same output</td></tr>
+<tr><th>Clients use their own AI</th><td data-c="What it causes">less hiring of professionals</td></tr>
+<tr><th>Robots do physical work</th><td data-c="What it causes">automation moves beyond the screen</td></tr>
+<tr><th>AI helps create AI</th><td data-c="What it causes">the first three speed up</td></tr>
+</tbody></table></div></details>
+<details><summary>Why can AI do what one appointment a month can't?</summary><p>Because it follows along every day: it looks at the photo of your plate, remembers your preferences, and makes the grocery list. In architecture, it redoes the floor plan as many times as you ask. Paying a person for that would cost too much. But AI can be wrong while sounding sure: the World Health Organization warns that these answers can be false, inaccurate, or incomplete.</p></details>
+<details><summary>How can jobs and workers both be in short supply?</summary><p>Business owners can't find people for farm work, construction, cleaning, and the night shift, because of the pay, the distance, and the effort. This shortage encourages them to buy robots.</p></details>
+<details><summary>If everyone uses robots, who will earn enough to buy?</summary><p>That question is still open. Machines lower costs, work declines, income gets tight, and people look for the cheapest option, which is the machine. Lower prices, new markets, and income policies can break this cycle. If only a few get the gains, there will be a lot of production and few people able to buy.</p></details>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> the ATM didn't put an end to banks. It put an end to the line of people who only wanted to get cash.</p>
+<p class="guarde"><span>Remember this</span> Ask less “Will AI replace me?” and more “Why would a client still call me?”</p>
+</article>
+
+<div class="lado" id="tabelas"><h3>The 3 parts side by side</h3>
+<div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Part</th><th>What changes</th><th>What you do</th></tr></thead><tbody>
+<tr><th>1 · College and the clock</th><td data-c="What changes">the program is slower than AI</td><td data-c="What you do">break the profession into tasks</td></tr>
+<tr><th>2 · The two speeds</th><td data-c="What changes">the law and family take longer</td><td data-c="What you do">get the degree and build a second path</td></tr>
+<tr><th>3 · The client with AI</th><td data-c="What changes">those who pay have AI too</td><td data-c="What you do">sell the result and the responsibility</td></tr>
+</tbody></table></div>
+<h3>How much pressure each program is under to change</h3>
+<p class="sub">This is INEMA's assessment, not a measurement. High pressure means the work and the teaching will change, not that the profession will end.</p>
+<div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Pressure</th><th>Programs</th></tr></thead><tbody>
+<tr><th>Very high</th><td data-c="Programs">Business Administration, Accounting, Marketing, Advertising, Journalism, Information Systems, Law, Design</td></tr>
+<tr><th>High</th><td data-c="Programs">Engineering, Architecture, Medicine, Agronomy, Psychology</td></tr>
+<tr><th>Moderate</th><td data-c="Programs">Nursing, Physical Therapy</td></tr>
+</tbody></table></div>
+<h3>What clients are already starting to solve another way</h3>
+<p class="sub">Each row is at a different stage. Some already work, others are still promises, and in health, law, and construction, a professional has the final say.</p>
+<div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Need</th><th>Used to turn to</th><th>Starting to use</th></tr></thead><tbody>
+<tr><th>Health</th><td data-c="Used to turn to">doctor's visit</td><td data-c="Starting to use">AI information and a health-tracking watch</td></tr>
+<tr><th>Nutrition</th><td data-c="Used to turn to">nutritionist</td><td data-c="Starting to use">AI that keeps track of meals</td></tr>
+<tr><th>Exercise</th><td data-c="Used to turn to">personal trainer</td><td data-c="Starting to use">camera that corrects your form</td></tr>
+<tr><th>Home</th><td data-c="Used to turn to">architect and interior designer</td><td data-c="Starting to use">AI that designs and shows it in 3D</td></tr>
+<tr><th>Studying</th><td data-c="Used to turn to">private tutor</td><td data-c="Starting to use">AI tutor at any hour</td></tr>
+<tr><th>Accounting and taxes</th><td data-c="Used to turn to">accounting firm</td><td data-c="Starting to use">AI that handles the bills</td></tr>
+<tr><th>Contracts</th><td data-c="Used to turn to">lawyer</td><td data-c="Starting to use">AI that reads and explains</td></tr>
+<tr><th>Websites and software</th><td data-c="Used to turn to">programmer</td><td data-c="Starting to use">AI that writes code</td></tr>
+<tr><th>Advertising</th><td data-c="Used to turn to">ad agency</td><td data-c="Starting to use">campaign made with AI</td></tr>
+<tr><th>Travel</th><td data-c="Used to turn to">travel agency</td><td data-c="Starting to use">AI that plans and books</td></tr>
+<tr><th>Farming</th><td data-c="Used to turn to">agronomy consulting</td><td data-c="Starting to use">sensors, drones, and AI</td></tr>
+<tr><th>Cleaning</th><td data-c="Used to turn to">housekeeping help</td><td data-c="Starting to use">robots, still in the early days</td></tr>
+</tbody></table></div></div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Key questions</p>
+<h2>Three questions that stall the decision</h2>
+<div class="questao">
+<h3 class="q-tit"><span>1</span>So should I drop out of college?</h3>
+<figure class="q-img"><img alt="An old brass key next to an electronic key lit up in green" height="505" loading="lazy" src="../assets/questao-1.jpg" width="900"></figure>
+<p class="sub">This guide doesn't tell anyone to quit their program. It helps you ask better questions before you pay, and not rely on a diploma alone.</p>
+<div class="duas">
+<div class="bloco"><h3>A diploma matters a lot when</h3><ul class="lista sim">
+<li><div><strong>The law requires it</strong><span>in Brazil: medicine, law, engineering, architecture, nursing, accounting, and psychology, among others. Elsewhere, check your local rules.</span></div></li>
+<li><div><strong>The program has real hands-on practice</strong><span>labs, clinics, job sites, internships from early on.</span></div></li>
+<li><div><strong>A government job or company asks for it</strong><span>check the official exam notice and the job posting before you choose.</span></div></li></ul></div>
+<div class="bloco"><h3>Ask more questions before paying when</h3><ul class="lista">
+<li><div><strong>The program only delivers content</strong><span>and you can find that content for free.</span></div></li>
+<li><div><strong>No one can say where the graduates are</strong><span>ask the college for that number.</span></div></li>
+<li><div><strong>AI is banned or ignored</strong><span>and the job market waiting for you already uses it.</span></div></li></ul></div>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> two keys open more doors than one.</p>
+<details class="doze"><summary>See the 12 questions to ask a college</summary><ol><li>Of those who graduated one or two years ago, how many work in the field? How do you know?</li><li>How many students who start the program finish it, and how long does it take?</li><li>How much will I pay through graduation, including price increases, fees, and materials?</li><li>In which semester do I start seeing patients, building, or practicing for real?</li><li>Is an internship guaranteed through a partnership, or do I find one on my own?</li><li>Can I use a real project as my final capstone?</li><li>What is the rule on using AI for assignments and exams? Is it in writing?</li><li>How does the professor know I learned, and didn't just turn something in?</li><li>What has changed in the program in the last 12 months because of AI?</li><li>Does the profession require a license? Is the program accredited, and does it qualify me for one?</li><li>If I want to stop halfway, do I leave with any certificate that counts?</li><li>After I graduate, can I come back to update one part without doing a whole new program?</li></ol><p class="mut">The <a href="https://github.com/inematds/universidade-2030/blob/main/fichas/en/PERGUNTAS.md" target="_blank" rel="noopener">full fact sheet</a> shows how to read the answers.</p></details>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>2</span>Will a robot be cheaper than a person?</h3>
+<figure class="q-img"><img alt="White humanoid robot fitting a sheet of metal into place in a factory" height="505" loading="lazy" src="../assets/questao-2.jpg" width="900"></figure>
+<p class="sub">It depends on how much work it really gets done. In a made-up example, a person costs R$5,000 (Brazilian reais) a month and a robot rents for R$2,500. If the robot is productive for all 480 hours, its hourly cost is 82% lower.</p>
+<div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Made-up example</th><th>Person</th><th>Robot</th></tr></thead><tbody>
+<tr><th>Cost per month</th><td data-c="Person">R$5,000</td><td data-c="Robot">R$2,500</td></tr>
+<tr><th>Hours per month</th><td data-c="Person">176</td><td data-c="Robot">480</td></tr>
+<tr><th>Cost per hour</th><td data-c="Person">R$28.41</td><td data-c="Robot">R$5.21</td></tr>
+<tr><th>Breaks even when productive for</th><td data-c="Person">—</td><td data-c="Robot">18% of the hours</td></tr>
+</tbody></table></div>
+<p class="sub">Power, maintenance, mistakes, and supervision are not included. Here is what already exists: in a BMW test in the United States in 2025, a humanoid placed sheet metal parts for welding, in ten-hour shifts, for ten months. And the company 1X advertises a home robot for US$20,000 or US$499 a month, with help from a remote operator for tasks it doesn't know how to do. We have not confirmed any delivery to a regular customer.</p>
+<p class="analogia"><b>Like in everyday life:</b> a washing machine is only worth it if you wash clothes in it.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>3</span>And if work becomes optional, why study?</h3>
+<p class="sub">In November 2025, Elon Musk predicted that work will be optional in 10 to 20 years. In December 2026, Bill Gates predicted that AI will have a strong impact on office work in about two years, or four, if it takes twice as long as he thinks. These are predictions, not facts.</p>
+<div class="duas">
+<div class="bloco"><h3>If they are right</h3><p class="mut">Studying is no longer just a path to a paycheck. What remains is the rest, which already mattered: thinking better, researching, creating, getting along with others, solving problems in your city, and giving meaning to your days. And someone will have to figure out how income reaches everyone.</p></div>
+<div class="bloco"><h3>If they are wrong</h3><p class="mut">You have a diploma, finished projects, and you know how to work with AI. Neither path was wasted.</p></div>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> no one stops cooking just because restaurants exist.</p>
+</div>
+</div></section>
+
+<section id="linha"><div class="wrap">
+<p class="kicker">What may come</p>
+<h2>From 2027 to 2040, in four stages</h2>
+<p class="sub">This is our own scenario, to start a conversation. The dates could be off in either direction. The technology may arrive in 2028, the effect on your wallet in 2033, and the change in the law not until 2040.</p>
+<div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>When</th><th>In college</th><th>For you</th></tr></thead><tbody>
+<tr><th>2027–2028</th><td data-c="In college">AI courses and debate over cheating; the structure stays the same</td><td data-c="For you">start your second path in your first year</td></tr>
+<tr><th>2029–2031</th><td data-c="In college">graduates struggle to land a first job; parents question the price and length</td><td data-c="For you">have something ready to show</td></tr>
+<tr><th>2032–2035</th><td data-c="In college">mergers, shorter programs, skills-based certificates</td><td data-c="For you">add certificates to your degree</td></tr>
+<tr><th>2035–2040</th><td data-c="In college">research, campus life, and connections matter more than lectures</td><td data-c="For you">go back to school when you need to</td></tr>
+</tbody></table></div>
+<div class="tabela-wrap" style="margin-top:18px"><table class="tabela empilha"><thead><tr><th>Who changes</th><th>How long it takes</th></tr></thead><tbody>
+<tr><th>AI, tools, and agents</th><td data-c="How long it takes">weeks and months</td></tr>
+<tr><th>People who work for themselves</th><td data-c="How long it takes">months</td></tr>
+<tr><th>Small businesses</th><td data-c="How long it takes">months to a few years</td></tr>
+<tr><th>Large companies and the job market</th><td data-c="How long it takes">years</td></tr>
+<tr><th>Universities</th><td data-c="How long it takes">several years</td></tr>
+<tr><th>Laws</th><td data-c="How long it takes">years or decades</td></tr>
+<tr><th>Family culture</th><td data-c="How long it takes">maybe generations</td></tr>
+</tbody></table></div>
+</div></section>
+
+<!-- SEM-IA: o kit é uma página que só faz conta; a IA da pessoa é opcional e fica fora do kit -->
+
+<section id="quanto-custa"><span id="custos"></span><div class="wrap">
+<p class="kicker">How much it costs</p>
+<h2>What is free and what you may pay for</h2>
+<p class="sub">The guide, the X-ray, and the fact sheets are free, with no sign-up and no usage fees. The X-ray runs in your browser, doesn't use AI, and doesn't send what you type. To build your 12-week plan, you paste the summary into the AI you already use: the free version of ChatGPT, Claude, or Gemini is enough to get started. College has its own price; ask for the total cost through graduation, not just the monthly tuition.</p>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Before you start</p>
+<h2>What you need, and what the kit doesn't promise</h2>
+<div class="duas">
+<div class="bloco"><h3>You need</h3><ul class="lista sim">
+<li><div><strong>A phone or computer with internet</strong><span>The X-ray opens in your browser.</span></div></li>
+<li><div><strong>Twenty minutes</strong><span>to look at the tasks calmly, ideally with someone who works in the field.</span></div></li>
+<li><div><strong>A real person to help</strong><span>The 90-day project is for someone, not to sit in a drawer.</span></div></li></ul></div>
+<div class="bloco"><h3>The kit doesn't promise</h3><ul class="lista">
+<li><div><strong>To predict the future of your profession</strong><span>It helps organize the conversation. The starting answers come from INEMA, and you correct them.</span></div></li>
+<li><div><strong>A job or income</strong><span>A project helps show what you know, and that's it.</span></div></li>
+<li><div><strong>To replace a degree</strong><span>Licensed professions still require coursework and a license.</span></div></li></ul></div>
+</div>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<p class="kicker">What's in the kit</p>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you find out what may change in your profession. It also helps you build a second path alongside college. To do that, you get the items below in Portuguese, English, and Spanish.</p>
+<div class="duas">
+<div class="bloco"><h3>The Career X-ray</h3><ul class="lista sim">
+<li><div><strong>15 majors already filled in</strong><span>with five tasks each, plus space to write in your own.</span></div></li>
+<li><div><strong>Results in four groups</strong><span>what the client does, what the company automates, what someone signs off on, and what stays with people.</span></div></li>
+<li><div><strong>The 90-day project</strong><span>one for each step, with proof that you learned it.</span></div></li>
+<li><div><strong>Two calculations</strong><span>person or robot, and how many professionals the job market needs.</span></div></li>
+<li><div><strong>The summary to paste into the AI</strong><span>with your answers in it.</span></div></li></ul></div>
+<div class="bloco"><h3>And what comes with it</h3><ul class="lista sim">
+<li><div><strong>12 questions for the college</strong><span>to take on your campus visit, before you enroll.</span></div></li>
+<li><div><strong>Sources</strong><span>every number, with its date and what it doesn't prove.</span></div></li>
+<li><div><strong>Playbook</strong><span>how to build the X-ray from scratch.</span></div></li>
+<li><div><strong>Automated tests</strong><span>11 checks of the calculations and the three languages.</span></div></li></ul></div>
+</div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">Get the kit</p>
+<h2>Paste this prompt into your AI</h2>
+<ol class="tres">
+<li><p>Open ChatGPT, Claude, or Gemini in a new chat. The free version works.</p></li>
+<li><p>Paste the prompt and answer the AI's questions.</p></li>
+<li><p>Check the result in the <a href="../../raio-x/?l=en">X-ray</a>. Then go back to <a href="#parte-2">part 2</a> to start the project.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>The text is for the AI. You just copy it.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
+</div>
+<pre id="pedidoTxt">I want to look at my profession and build a second path alongside college or work. Ask one question at a time and use simple language.
+1. Ask what my major or profession is, what year I'm in, and how much free time I have each week.
+2. List five tasks in this profession with me. For each one, ask: Can the client already do it alone with AI? Does the company automate it? Does the law, being there in person, or responsibility require a human?
+3. Show in a table what may slip out of my hands and what stays with people.
+4. Suggest a 90-day project to help a real person, split into 12 weeks, with one deliverable per week and a way for me to prove I learned without AI at my side.
+5. Tell me what I can't do without a degree, a license, or supervision.
+Don't make up job market data: if you cite a number, give the source and date. A forecast is a forecast, not a fact. Don't tell me to drop out, and don't promise a job or income.
+If you can open links, the method is at https://github.com/inematds/universidade-2030</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>Just want a look?</h3><p class="mut">Open the <a href="../../raio-x/?l=en">Career X-ray</a> in your browser, with nothing to install.</p></div>
+<div class="bloco"><h3>Where to download?</h3><p class="mut">No need to. If you want the whole folder, the repository is <a href="https://github.com/inematds/universidade-2030" target="_blank" rel="noopener">github.com/inematds/universidade-2030</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">The files are listed in the <a href="https://github.com/inematds/universidade-2030/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/inematds/universidade-2030/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+</div>
+</div></div></section>
+
+<section id="video" data-gv-secao hidden><div class="wrap">
+<p class="kicker">Videos</p>
+<h2>Watch the project on video</h2>
+
+<!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
+
+
+<!-- VIDEOS:FIM -->
+</div></section>
+
+
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Measured</p>
+<h2>What has a number, and what it doesn't prove</h2>
+<div class="numeros">
+<div class="numero"><b>−4.2%</b><span>in employment of young people ages 22 to 25 in the jobs most exposed to AI, compared with −1.3% in the least exposed. United States, November 2026 versus November 2025. It doesn't prove that AI caused it.</span></div>
+<div class="numero"><b>32%</b><span>of adults in the United States used AI for health information in the past year. Survey from February and March 2026. It doesn't prove the answer was right.</span></div>
+<div class="numero"><b>3.0%</b><span>unemployment among college graduates in Brazil, compared with 5.8% for high school graduates. Third quarter of 2026. It doesn't prove that a degree guarantees a job.</span></div>
+<div class="numero"><b>39.4%</b><span>of employed college graduates in Brazil were in jobs that usually don't require a degree. Data from 2022.</span></div>
+</div>
+<p class="sub" style="font-size:.93rem">Sources, read on December 26, 2026: <a href="https://digitaleconomy.stanford.edu/app/uploads/2026/12/AIEI_MU_Dec26.pdf" target="_blank" rel="noopener">Stanford Digital Economy Lab</a> (in English), <a href="https://www.kff.org/public-opinion/kff-tracking-poll-on-health-information-and-trust-use-of-ai-for-health-information-and-advice/" target="_blank" rel="noopener">KFF</a> (in English), <a href="https://biblioteca.ibge.gov.br/visualizacao/periodicos/2421/pnact_2026_3tri.pdf" target="_blank" rel="noopener">IBGE, Continuous PNAD</a> and <a href="https://agenciagov.ebc.com.br/noticias/202612/quase-4-em-cada-10-trabalhadores-com-ensino-superior-exercem-ocupacoes-que-nao-exigem-essa-formacao" target="_blank" rel="noopener">IBGE, via Agência Gov</a>. The full list, with Gates, Musk, Clark, BMW, 1X, MEC, Sydney, NYU, and WHO, is in <a href="https://github.com/inematds/universidade-2030/blob/main/fichas/en/FONTES.md" target="_blank" rel="noopener">Sources</a>.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Questions</p>
+<h2>Questions before you decide</h2>
+<div class="faq">
+<details><summary>Will there be no jobs left for everyone?</summary><p>There is no agreement on this. The World Economic Forum surveyed employers. In January 2025, it predicted that by 2030 more jobs would be created (170 million) than eliminated (92 million), with 39% of skills changing. The job may still exist and ask something different of you.</p></details>
+<details><summary>Which profession is safe?</summary><p>No whole profession is. Some tasks are safe: the ones that call for being there in person, trust, responsibility, or a professional license. Choose a program where you get to do them early.</p></details>
+<details><summary>I'm already in my last year. Is it too late?</summary><p>No. Do a 90-day project on a problem in your field. Then use your final college project to show something that works.</p></details>
+<details><summary>My child wants a program that is under a lot of pressure. Should I say no?</summary><p>No. Do the X-ray together and take the 12 questions to the college. Real interest counts for a lot when it comes to finishing a program.</p></details>
+<details><summary>Where can I learn the second path?</summary><p>At inema.club, for free. <a href="https://inematds.github.io/profissional-2030/en/" target="_blank" rel="noopener">Professional 2030</a> has a foundation course and four training tracks, and <a href="https://inematds.github.io/futuro2028/guia/en/" target="_blank" rel="noopener">2028 Ladder</a> explains the steps.</p></details>
+<details><summary>Can I use AI instead of a doctor or a lawyer?</summary><p>Use it to understand things and prepare questions. A diagnosis, medicine, an important contract, or a lawsuit needs a professional, who is accountable for what they do.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+<h2>What part of your job would a client still pay you to do in 2030?</h2>
+<p>College doesn't end in 2030. What ends is relying on it alone. The guide and the Career X-ray are free at inema.club, right on the web.</p>
+<div class="cta"><a class="btn" href="../../raio-x/?l=en">Get your career X-ray</a></div>
+<p class="tresv"><a href="#comecar">Copy the prompt</a> · <a href="https://github.com/inematds/universidade-2030/blob/main/PLAYBOOK.en.md">Build from scratch (playbook)</a> · <a href="https://github.com/inematds/universidade-2030">The kit on GitHub</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <span>University 2030 · an INEMA kit</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/universidade-2030" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Light theme</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Light theme", "temaEscuro": "Dark theme", "copiado": "Copied", "avisoCopiado": "Prompt copied.", "selecione": "Select the text and copy", "pausar": "Pause", "repetir": "Replay", "proximo": "Next: ", "voltar": "Back: ", "pegar": "Get the kit", "ainda": "Not quite. "};
+(function(){
+  var K='universidade-2030-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+/* Formato 2.1: uma parte aberta por vez, desenho por casos e pergunta. Serve para qualquer número de partes. Textos em T. */
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+  var partes=$$('.parte'), tri=$('.trilha'), links=tri?$$('a',tri):[];
+  var nome=function(i){return links[i]?links[i].textContent.replace(/^\d+\.\s*/,''):''};
+  document.documentElement.classList.add('js');
+  var topo=tri||partes[0], anc=document.createElement('div');
+  if(topo){ anc.className='ancora'; topo.parentNode.insertBefore(anc,topo); }
+  function abre(n,rola){
+    if(partes.length<2) return;
+    partes.forEach(function(p,i){ if(i+1===n) p.removeAttribute('hidden'); else p.setAttribute('hidden','onbeforematch' in document.body?'until-found':''); });
+    links.forEach(function(a,i){ if(i+1===n){a.setAttribute('aria-current','step');a.classList.add('visto')} else a.removeAttribute('aria-current'); });
+    var at=links[n-1]; if(at) tri.scrollLeft=at.offsetLeft-tri.offsetLeft-(tri.clientWidth-at.offsetWidth)/2;   /* muitas partes no celular: a ativa fica à vista */
+    if(rola){ anc.scrollIntoView(); var h=$('.p-tit',partes[n-1]); if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})} }
+  }
+  partes.forEach(function(p,i){
+    var d=document.createElement('div'); d.className='passa';
+    function bt(h,t,c){var a=document.createElement('a');a.className=c;a.href=h;a.textContent=t;d.appendChild(a)}
+    if(i<partes.length-1) bt('#parte-'+(i+2),T.proximo+nome(i+1),'btn'); else if($('#comecar')) bt('#comecar',T.pegar,'btn');
+    if(i) bt('#parte-'+i,T.voltar+nome(i-1),'btn ghost');
+    p.appendChild(d); p.addEventListener('beforematch',function(){abre(i+1)});
+  });
+  function daUrl(rola){ var m=/^#parte-(\d+)$/.exec(location.hash); if(m&&partes[m[1]-1]) abre(+m[1],rola); }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href^="#parte-"]'); if(!a||!$(a.getAttribute('href'))) return;
+    e.preventDefault(); var h=a.getAttribute('href'); if(location.hash!==h) history.pushState(null,'',h);
+    daUrl(true);
+    if(partes.length<2) $(h).scrollIntoView();
+    if(a.classList.contains('ir')){ var f=$(h+' .faca-cab'); if(f) f.scrollIntoView(); }
+  });
+  addEventListener('popstate',function(){daUrl(true)}); addEventListener('hashchange',function(){daUrl(true)});
+  abre(1); daUrl(true);
+
+  /* desenho: a escolha de cada grupo forma o caso ("a" ou "a+b") */
+  $$('.lab').forEach(function(L){
+    var gs=$$('[data-grupo]',L); if(!gs.length) return;
+    function pinta(){ var k=gs.map(function(g){var b=$('[aria-pressed=true]',g);return b?b.dataset.ver:''}).join('+');
+      $$('[data-caso]',L).forEach(function(c){ if(c.dataset.caso===k) c.removeAttribute('hidden'); else c.setAttribute('hidden','') }); }
+    gs.forEach(function(g){ var bs=$$('[data-ver]',g);
+      bs.forEach(function(b,i){ b.setAttribute('aria-pressed',i===0); b.addEventListener('click',function(){ bs.forEach(function(x){x.setAttribute('aria-pressed',x===b)}); pinta(); }); }); });
+    pinta();
+  });
+
+  $$('.quiz').forEach(function(q){ var bs=$$('[data-q]',q); bs.forEach(function(b){ b.addEventListener('click',function(){
+    bs.forEach(function(x){delete x.dataset.r}); var t=b.dataset.q, ok=t.indexOf('ok|')===0;
+    b.dataset.r=ok?'certo':'errado'; $('.dito',q).textContent=ok?t.slice(3):T.ainda+t; }) }) });
+})();
+</script>
+</body>
+</html>

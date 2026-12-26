@@ -1,0 +1,107 @@
+{
+ "ui": {
+  "titulo": "Career X-ray",
+  "volta": "← University 2030",
+  "h1": "What's left of your profession when the client has AI too?",
+  "sub": "Pick your major or profession, adjust the tasks, and see who can do each one. The math runs in your browser, and nothing is sent anywhere.",
+  "p1": "1. Which major or profession?",
+  "outra": "Other (type in the tasks)",
+  "p2": "2. Who can do each task?",
+  "p2d": "The answers below are a starting point from INEMA, not a measurement. Change anything that's different in your city or your field.",
+  "tarefa": "Task",
+  "cliente": "The client handles it alone with AI",
+  "empresa": "The company automates it",
+  "trava": "What still requires a person",
+  "t_": "Nothing",
+  "t_lei": "The law requires a professional",
+  "t_corpo": "You have to be there, hands-on",
+  "t_confianca": "Someone has to be accountable for it",
+  "mais": "Add task",
+  "tirar": "Remove",
+  "p3": "Your X-ray",
+  "vazio": "Type in at least one task to see the result.",
+  "c_cliente": "The client may stop buying it",
+  "c_empresa": "The company may automate it",
+  "c_assina": "AI does it, a person answers for it",
+  "c_gente": "Still done by people, for now",
+  "a_cliente": "Don't rely on selling just this. Do it fast with AI and charge for the whole result.",
+  "a_empresa": "Learn to direct the AI that does this. These are the entry-level jobs that are shrinking the most.",
+  "a_assina": "This is where your degree and accountability count. Learn to check the AI's work, not just use it.",
+  "a_gente": "Look for internships and hands-on practice in this from your first year.",
+  "v_alto": "Tasks that could leave your hands: {x} of {n}. Start your second path now, alongside your degree.",
+  "v_medio": "Tasks that could leave your hands: {x} of {n}. The profession is changing, and people who learn both things will be better off.",
+  "v_baixo": "Tasks that could leave your hands: {x} of {n}. The core stays with people, but the routine work around it will change.",
+  "p4": "3. Your next step, alongside college",
+  "p4d": "Which step are you on with AI today? (AL1 to AL5 are the steps of the INEMA 2028 Ladder)",
+  "prazo": "Your 90-day project",
+  "prova": "How you prove you learned it",
+  "p5": "Two calculations to run with your own numbers",
+  "p5d": "The values already filled in are a made-up example to show how the math works. Replace them with yours.",
+  "robo": "Person or robot: how much does each hour of work cost?",
+  "r_pessoa": "Monthly cost of the person (R$)",
+  "r_hp": "Person's hours per month",
+  "r_robo": "Monthly robot rental (R$)",
+  "r_hr": "Robot's hours per month",
+  "r_ap": "How many of those hours the robot is actually productive (%)",
+  "r_res": "Person: R$ {p} per hour. Robot: R$ {r} per productive hour.",
+  "r_emp": "The robot breaks even with the person when it's productive {e}% of its hours. Energy, maintenance, and supervision are not included in this calculation.",
+  "r_nunca": "Even if it's productive 100% of its hours, the robot doesn't break even with the person. Energy, maintenance, and supervision are not included in this calculation.",
+  "prof": "How many professionals does the market need?",
+  "f_hoje": "Professionals today",
+  "f_vezes": "How many times more clients each one serves with AI",
+  "f_dem": "How much demand grows (%; 100 = doubles)",
+  "f_res": "{n} professionals would be needed: {s}.",
+  "f_menos": "{x}% fewer",
+  "f_mais": "{x}% more",
+  "f_igual": "the same number as today",
+  "f_emp": "For no one to be left over, demand would need to grow {e}%.",
+  "p6": "Take it to your AI",
+  "p6d": "Copy the summary and paste it into ChatGPT, Claude, or Gemini to build your plan together.",
+  "copiar": "Copy the summary",
+  "copiado": "Copied",
+  "falhou": "Couldn't copy. Select the text and copy it.",
+  "prompt": "My profession or major: {curso}.\nTasks and who can do each one (my assessment):\n{lista}\nToday I'm on the \"{degrau}\" step with AI.\n\nHelp me put together a 90-day plan, alongside college or work:\n1. Ask how many hours a week I have and who is a real person I could help.\n2. Suggest a small project that uses the tasks that stay with people or that require accountability.\n3. Break it into 12 weeks, with one deliverable per week and how I prove I learned it without AI at my side.\n4. Tell me what I can't do without a degree, a professional license, or supervision.\nDon't make up market data. If you cite a number, give the source and date. Don't tell me to drop out.",
+  "nota": "This X-ray helps you organize your conversation and doesn't predict the future. The legal requirements are those of Brazil; check with your profession's licensing board.",
+  "tema": "Light or dark theme",
+  "fim": "Learn for free at"
+ },
+ "degraus": [
+  {"id": "AL1", "nome": "I do everything by hand", "foco": "Learn with AI", "projeto": "Pick a tough subject. Ask AI to quiz you and correct your explanations instead of giving you the answer.", "prova": "Explain the topic to someone without looking anything up, and answer three questions."},
+  {"id": "AL2", "nome": "AI helps me", "foco": "Produce with AI", "projeto": "Do a real piece of work for a real person: a document, a spreadsheet, some research. Write down what AI got wrong.", "prova": "Show the deliverable and the list of what you corrected and why."},
+  {"id": "AL3", "nome": "AI does it and I approve", "foco": "Build with AI", "projeto": "Build a small tool that solves a problem for someone in your field.", "prova": "A person used it, complained about something, and you fixed it."},
+  {"id": "AL4", "nome": "I just check", "foco": "Delegate and validate", "projeto": "Hand a whole routine over to AI, with written rules for what it can and can't do.", "prova": "A 30-day log of the errors found and what changed after each one."},
+  {"id": "AL5", "nome": "AI takes care of it and calls me", "foco": "Operate", "projeto": "Keep a service running for a client or a community, with someone responding when it fails.", "prova": "The service ran for 30 days and you can explain every outage."}
+ ],
+ "cursos": [
+  {"id": "administracao", "nome": "Business Administration", "tarefas": [
+   ["Put together reports and results spreadsheets", 1, 1, ""], ["Write processes, policies, and presentations", 1, 1, ""], ["Manage accounts payable and receivable", 1, 1, ""], ["Negotiate with suppliers and major clients", 0, 0, "confianca"], ["Lead people and make decisions in a crisis", 0, 0, "confianca"]]},
+  {"id": "contabeis", "nome": "Accounting", "tarefas": [
+   ["Enter and classify invoices", 1, 1, ""], ["Calculate taxes for a simple business", 1, 1, ""], ["Prepare reports for the business owner", 1, 1, ""], ["Sign the balance sheet", 0, 1, "lei"], ["Defend the company in a tax audit", 0, 0, "confianca"]]},
+  {"id": "marketing", "nome": "Marketing", "tarefas": [
+   ["Write posts, ads, and emails", 1, 1, ""], ["Create images and short videos", 1, 1, ""], ["Set up campaigns and read the numbers", 1, 1, ""], ["Listen to customers and find out what they want", 0, 0, "confianca"], ["Decide on the brand promise and answer for it", 0, 0, "confianca"]]},
+  {"id": "publicidade", "nome": "Advertising", "tarefas": [
+   ["Create variations of an ad", 1, 1, ""], ["Edit video and audio", 1, 1, ""], ["Plan media and budget", 0, 1, ""], ["Direct a shoot with people", 0, 0, "corpo"], ["Defend the idea in front of the client", 0, 0, "confianca"]]},
+  {"id": "jornalismo", "nome": "Journalism", "tarefas": [
+   ["Summarize press releases and wire stories", 1, 1, ""], ["Transcribe and organize interviews", 1, 1, ""], ["Write headlines and captions", 1, 1, ""], ["Report on the street and earn the source's trust", 0, 0, "corpo"], ["Decide to publish and answer for mistakes", 0, 0, "confianca"]]},
+  {"id": "sistemas", "nome": "Information Systems", "tarefas": [
+   ["Write code for screens and sign-up forms", 1, 1, ""], ["Fix simple bugs", 1, 1, ""], ["Write tests and documentation", 0, 1, ""], ["Understand the problem of the people who will use it", 0, 0, "confianca"], ["Answer for the system's security and failures", 0, 1, "confianca"]]},
+  {"id": "direito", "nome": "Law", "tarefas": [
+   ["Explain a simple contract", 1, 1, ""], ["Research laws and court rulings", 1, 1, ""], ["Write the first draft of a legal filing", 0, 1, "lei"], ["Represent the client in a lawsuit", 0, 0, "lei"], ["Negotiate a tough settlement", 0, 0, "confianca"]]},
+  {"id": "design", "nome": "Design", "tarefas": [
+   ["Create logos and simple graphics", 1, 1, ""], ["Resize artwork into multiple formats", 1, 1, ""], ["Design screens for a typical website", 1, 1, ""], ["Watch people using the product", 0, 0, "corpo"], ["Choose the direction and defend the decision", 0, 0, "confianca"]]},
+  {"id": "engenharia", "nome": "Engineering", "tarefas": [
+   ["Do repetitive calculations and drawings", 0, 1, ""], ["Compare materials and costs", 1, 1, ""], ["Simulate design alternatives", 0, 1, "confianca"], ["Sign off as the engineer of record", 0, 0, "lei"], ["Oversee the construction site or the machine", 0, 0, "corpo"]]},
+  {"id": "arquitetura", "nome": "Architecture", "tarefas": [
+   ["Create floor plan options", 1, 1, ""], ["Generate 3D images of the house", 1, 1, ""], ["Compare sun, wind, and materials", 1, 1, ""], ["Sign off as the architect of record", 0, 0, "lei"], ["Visit the lot and oversee construction", 0, 0, "corpo"]]},
+  {"id": "medicina", "nome": "Medicine", "tarefas": [
+   ["Explain tests and diseases in plain language", 1, 1, ""], ["Write up the medical record", 0, 1, "confianca"], ["Make the diagnosis and prescribe", 0, 1, "lei"], ["Examine and operate", 0, 0, "corpo"], ["Deliver bad news", 0, 0, "confianca"]]},
+  {"id": "agronomia", "nome": "Agronomy", "tarefas": [
+   ["Read satellite and sensor images", 1, 1, ""], ["Put together a planting calendar", 1, 1, ""], ["Calculate fertilizer needs from soil analysis", 1, 1, "confianca"], ["Write a pesticide prescription", 0, 0, "lei"], ["Walk the fields and find the problem", 0, 0, "corpo"]]},
+  {"id": "psicologia", "nome": "Psychology", "tarefas": [
+   ["Explain concepts and simple exercises", 1, 1, ""], ["Organize records and reports", 0, 1, "confianca"], ["Administer psychological tests", 0, 0, "lei"], ["Care for someone in distress", 0, 0, "confianca"], ["Act in a high-risk situation", 0, 0, "confianca"]]},
+  {"id": "enfermagem", "nome": "Nursing", "tarefas": [
+   ["Fill out charts and shift schedules", 0, 1, ""], ["Give guidance on simple care at home", 1, 1, ""], ["Give medication and dress wounds", 0, 0, "corpo"], ["Notice that a patient has gotten worse", 0, 1, "corpo"], ["Coordinate the shift team", 0, 0, "lei"]]},
+  {"id": "fisioterapia", "nome": "Physical Therapy", "tarefas": [
+   ["Put together an exercise list", 1, 1, ""], ["Correct movement through a camera", 1, 1, "confianca"], ["Assess the injury hands-on", 0, 0, "corpo"], ["Treat a patient after surgery", 0, 0, "lei"], ["Keep the person motivated to the end", 0, 0, "confianca"]]}
+ ]
+}

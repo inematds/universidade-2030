@@ -1,0 +1,107 @@
+{
+ "ui": {
+  "titulo": "Raio-X da Profissão",
+  "volta": "← Universidade 2030",
+  "h1": "O que sobra da sua profissão quando o cliente também tem IA?",
+  "sub": "Escolha o curso ou a profissão, ajuste as tarefas e veja quem pode fazer cada uma. A conta roda no seu navegador e nada é enviado.",
+  "p1": "1. Qual curso ou profissão?",
+  "outra": "Outra (escreva as tarefas)",
+  "p2": "2. Quem pode fazer cada tarefa?",
+  "p2d": "As respostas abaixo são um ponto de partida do INEMA, não uma medição. Mude o que for diferente na sua cidade ou na sua área.",
+  "tarefa": "Tarefa",
+  "cliente": "O cliente resolve sozinho com IA",
+  "empresa": "A empresa automatiza",
+  "trava": "O que ainda exige uma pessoa",
+  "t_": "Nada",
+  "t_lei": "A lei exige um profissional",
+  "t_corpo": "Precisa estar lá, com as mãos",
+  "t_confianca": "Alguém tem de responder por isso",
+  "mais": "Acrescentar tarefa",
+  "tirar": "Tirar",
+  "p3": "O seu raio-x",
+  "vazio": "Escreva pelo menos uma tarefa para ver o resultado.",
+  "c_cliente": "O cliente pode parar de comprar",
+  "c_empresa": "A empresa pode automatizar",
+  "c_assina": "A IA faz, uma pessoa responde",
+  "c_gente": "Continua com gente, por enquanto",
+  "a_cliente": "Não dependa de vender só isto. Faça rápido com IA e cobre pelo resultado inteiro.",
+  "a_empresa": "Aprenda a comandar a IA que faz isto. É a vaga de entrada que mais encolhe.",
+  "a_assina": "É aqui que o diploma e a responsabilidade pesam. Aprenda a conferir a IA, não só a usar.",
+  "a_gente": "Procure estágio e prática nisto desde o primeiro ano.",
+  "v_alto": "Podem sair das suas mãos: {x} de {n} tarefas. Comece o segundo caminho agora, junto com o curso.",
+  "v_medio": "Podem sair das suas mãos: {x} de {n} tarefas. A profissão muda, e quem aprende as duas coisas chega melhor.",
+  "v_baixo": "Podem sair das suas mãos: {x} de {n} tarefas. A base continua com gente, mas a rotina em volta vai mudar.",
+  "p4": "3. O próximo passo, junto com a faculdade",
+  "p4d": "Em que degrau você está hoje com a IA? (AL1 a AL5 são os degraus da Escada 2028, do INEMA)",
+  "prazo": "Seu projeto de 90 dias",
+  "prova": "Como você prova que aprendeu",
+  "p5": "Duas contas para fazer com os seus números",
+  "p5d": "Os valores que já vêm preenchidos são um exemplo inventado para mostrar a conta. Troque pelos seus.",
+  "robo": "Pessoa ou robô: quanto custa cada hora de trabalho?",
+  "r_pessoa": "Custo mensal da pessoa (R$)",
+  "r_hp": "Horas da pessoa por mês",
+  "r_robo": "Aluguel mensal do robô (R$)",
+  "r_hr": "Horas do robô por mês",
+  "r_ap": "Quanto dessas horas o robô rende de verdade (%)",
+  "r_res": "Pessoa: R$ {p} por hora. Robô: R$ {r} por hora que rende.",
+  "r_emp": "O robô empata com a pessoa quando rende {e}% das horas. Energia, manutenção e supervisão ficam fora desta conta.",
+  "r_nunca": "Nem rendendo 100% das horas o robô empata com a pessoa. Energia, manutenção e supervisão ficam fora desta conta.",
+  "prof": "De quantos profissionais o mercado precisa?",
+  "f_hoje": "Profissionais hoje",
+  "f_vezes": "Quantas vezes mais clientes cada um atende com IA",
+  "f_dem": "Quanto a procura cresce (%; 100 = dobra)",
+  "f_res": "Seriam precisos {n} profissionais: {s}.",
+  "f_menos": "{x}% a menos",
+  "f_mais": "{x}% a mais",
+  "f_igual": "o mesmo número de hoje",
+  "f_emp": "Para ninguém sobrar, a procura precisaria crescer {e}%.",
+  "p6": "Leve para a sua IA",
+  "p6d": "Copie o resumo e cole no ChatGPT, no Claude ou no Gemini para montar o plano com você.",
+  "copiar": "Copiar o resumo",
+  "copiado": "Copiado",
+  "falhou": "Não deu para copiar. Selecione o texto e copie.",
+  "prompt": "Minha profissão ou curso: {curso}.\nTarefas e quem pode fazer cada uma (minha avaliação):\n{lista}\nHoje eu estou no degrau \"{degrau}\" com a IA.\n\nMe ajude a montar um plano de 90 dias, junto com a faculdade ou o trabalho:\n1. Pergunte quantas horas por semana eu tenho e quem é uma pessoa real que eu poderia ajudar.\n2. Proponha um projeto pequeno que use as tarefas que continuam com gente ou que exigem responsabilidade.\n3. Divida em 12 semanas, com uma entrega por semana e como eu provo que aprendi sem a IA do lado.\n4. Diga o que eu não posso fazer sem diploma, registro ou supervisão.\nNão invente dados do mercado. Se citar número, diga a fonte e a data. Não me mande largar o curso.",
+  "nota": "Este raio-x organiza a sua conversa e não prevê o futuro. As exigências de lei são as do Brasil; confira no conselho da profissão.",
+  "tema": "Tema claro ou escuro",
+  "fim": "Aprenda de graça no"
+ },
+ "degraus": [
+  {"id": "AL1", "nome": "Faço tudo à mão", "foco": "Aprender com a IA", "projeto": "Escolha uma matéria difícil. Peça à IA para fazer perguntas e corrigir as suas explicações, em vez de dar a resposta.", "prova": "Explique o assunto a alguém, sem consultar nada, e responda a três perguntas."},
+  {"id": "AL2", "nome": "A IA me ajuda", "foco": "Produzir com a IA", "projeto": "Faça um trabalho real para uma pessoa real: um texto, uma planilha, uma pesquisa. Anote o que a IA errou.", "prova": "Mostre a entrega e a lista do que você corrigiu e por quê."},
+  {"id": "AL3", "nome": "A IA faz e eu aprovo", "foco": "Construir com a IA", "projeto": "Construa uma ferramenta pequena que resolva um problema de alguém da sua área.", "prova": "Uma pessoa usou, reclamou de algo e você consertou."},
+  {"id": "AL4", "nome": "Eu só confiro", "foco": "Delegar e validar", "projeto": "Entregue uma rotina inteira à IA, com regras escritas do que ela pode e do que não pode fazer.", "prova": "Um registro de 30 dias com os erros encontrados e o que mudou depois de cada um."},
+  {"id": "AL5", "nome": "A IA cuida e me chama", "foco": "Operar", "projeto": "Mantenha um serviço no ar para um cliente ou uma comunidade, com alguém respondendo quando falha.", "prova": "O serviço rodou 30 dias e você sabe explicar cada parada."}
+ ],
+ "cursos": [
+  {"id": "administracao", "nome": "Administração", "tarefas": [
+   ["Montar relatório e planilha de resultados", 1, 1, ""], ["Escrever processo, política e apresentação", 1, 1, ""], ["Controlar contas a pagar e a receber", 1, 1, ""], ["Negociar com fornecedor e cliente grande", 0, 0, "confianca"], ["Liderar gente e decidir numa crise", 0, 0, "confianca"]]},
+  {"id": "contabeis", "nome": "Ciências contábeis", "tarefas": [
+   ["Lançar e classificar notas", 1, 1, ""], ["Calcular imposto de um negócio simples", 1, 1, ""], ["Montar relatório para o dono da empresa", 1, 1, ""], ["Assinar balanço", 0, 1, "lei"], ["Defender a empresa numa fiscalização", 0, 0, "confianca"]]},
+  {"id": "marketing", "nome": "Marketing", "tarefas": [
+   ["Escrever post, anúncio e e-mail", 1, 1, ""], ["Criar imagem e vídeo curto", 1, 1, ""], ["Configurar campanha e ler números", 1, 1, ""], ["Ouvir cliente e descobrir o que ele quer", 0, 0, "confianca"], ["Decidir a promessa da marca e responder por ela", 0, 0, "confianca"]]},
+  {"id": "publicidade", "nome": "Publicidade", "tarefas": [
+   ["Criar variações de peça", 1, 1, ""], ["Editar vídeo e áudio", 1, 1, ""], ["Planejar mídia e orçamento", 0, 1, ""], ["Dirigir uma gravação com pessoas", 0, 0, "corpo"], ["Defender a ideia diante do cliente", 0, 0, "confianca"]]},
+  {"id": "jornalismo", "nome": "Jornalismo", "tarefas": [
+   ["Resumir comunicado e notícia de agência", 1, 1, ""], ["Transcrever e organizar entrevista", 1, 1, ""], ["Escrever título e legenda", 1, 1, ""], ["Apurar na rua e ganhar a confiança da fonte", 0, 0, "corpo"], ["Decidir publicar e responder pelo erro", 0, 0, "confianca"]]},
+  {"id": "sistemas", "nome": "Sistemas de informação", "tarefas": [
+   ["Escrever código de tela e cadastro", 1, 1, ""], ["Corrigir erro simples", 1, 1, ""], ["Escrever teste e documentação", 0, 1, ""], ["Entender o problema de quem vai usar", 0, 0, "confianca"], ["Responder pela segurança e pela falha do sistema", 0, 1, "confianca"]]},
+  {"id": "direito", "nome": "Direito", "tarefas": [
+   ["Explicar um contrato simples", 1, 1, ""], ["Pesquisar lei e decisão", 1, 1, ""], ["Escrever a primeira versão de uma petição", 0, 1, "lei"], ["Representar o cliente num processo", 0, 0, "lei"], ["Negociar um acordo difícil", 0, 0, "confianca"]]},
+  {"id": "design", "nome": "Design", "tarefas": [
+   ["Criar logotipo e peça simples", 1, 1, ""], ["Adaptar arte para vários tamanhos", 1, 1, ""], ["Desenhar tela de site comum", 1, 1, ""], ["Observar pessoas usando o produto", 0, 0, "corpo"], ["Escolher o caminho e defender a decisão", 0, 0, "confianca"]]},
+  {"id": "engenharia", "nome": "Engenharia", "tarefas": [
+   ["Fazer cálculo e desenho repetitivo", 0, 1, ""], ["Comparar materiais e custos", 1, 1, ""], ["Simular alternativas de projeto", 0, 1, "confianca"], ["Assinar como responsável técnico", 0, 0, "lei"], ["Acompanhar a obra ou a máquina", 0, 0, "corpo"]]},
+  {"id": "arquitetura", "nome": "Arquitetura", "tarefas": [
+   ["Criar opções de planta", 1, 1, ""], ["Gerar imagem em 3D da casa", 1, 1, ""], ["Comparar sol, vento e materiais", 1, 1, ""], ["Assinar como responsável técnico", 0, 0, "lei"], ["Visitar o terreno e acompanhar a obra", 0, 0, "corpo"]]},
+  {"id": "medicina", "nome": "Medicina", "tarefas": [
+   ["Explicar exame e doença em linguagem simples", 1, 1, ""], ["Escrever o prontuário", 0, 1, "confianca"], ["Fechar o diagnóstico e receitar", 0, 1, "lei"], ["Examinar e operar", 0, 0, "corpo"], ["Dar uma notícia difícil", 0, 0, "confianca"]]},
+  {"id": "agronomia", "nome": "Agronomia", "tarefas": [
+   ["Ler imagem de satélite e de sensor", 1, 1, ""], ["Montar calendário de plantio", 1, 1, ""], ["Calcular adubação a partir da análise do solo", 1, 1, "confianca"], ["Emitir receita de agrotóxico", 0, 0, "lei"], ["Andar na lavoura e achar o problema", 0, 0, "corpo"]]},
+  {"id": "psicologia", "nome": "Psicologia", "tarefas": [
+   ["Explicar conceitos e exercícios simples", 1, 1, ""], ["Organizar registros e relatórios", 0, 1, "confianca"], ["Aplicar teste psicológico", 0, 0, "lei"], ["Atender alguém em sofrimento", 0, 0, "confianca"], ["Agir numa situação de risco", 0, 0, "confianca"]]},
+  {"id": "enfermagem", "nome": "Enfermagem", "tarefas": [
+   ["Preencher registro e escala", 0, 1, ""], ["Orientar sobre cuidado simples em casa", 1, 1, ""], ["Aplicar medicação e fazer curativo", 0, 0, "corpo"], ["Perceber que o paciente piorou", 0, 1, "corpo"], ["Coordenar a equipe do plantão", 0, 0, "lei"]]},
+  {"id": "fisioterapia", "nome": "Fisioterapia", "tarefas": [
+   ["Montar lista de exercícios", 1, 1, ""], ["Corrigir movimento pela câmera", 1, 1, "confianca"], ["Avaliar a lesão com as mãos", 0, 0, "corpo"], ["Tratar um paciente depois da cirurgia", 0, 0, "lei"], ["Manter a pessoa motivada até o fim", 0, 0, "confianca"]]}
+ ]
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raio-X da Profissão — Universidade 2030</title>
+<meta name="description" content="Escolha o curso ou a profissão e veja quais tarefas o cliente já resolve com IA, quais a empresa automatiza e quais continuam com gente. Grátis, no navegador.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0c10;--card:#17171e;--tx:#f2f2f5;--mut:#b4b4c0;--ln:#2c2c37;--amb:#FACC15;--link:#FACC15;--sky:#38bdf8;--pro:#cbd5e1;--c1:#f87171;--c2:#fb923c;--c3:#38bdf8;--c4:#4ade80}
+body.light{--bg:#fafaf7;--card:#fff;--tx:#17171e;--mut:#52525e;--ln:#dcdce2;--link:#854d0e;--sky:#0369a1;--pro:#b45309;--c1:#b91c1c;--c2:#c2410c;--c3:#0369a1;--c4:#15803d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 Inter,sans-serif}
+main,nav{max-width:920px;margin:auto;padding:0 20px}nav{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding-top:16px;font-weight:600}
+nav a{text-decoration:none;color:var(--mut)}nav .e{flex:1}button{font:inherit;cursor:pointer}
+nav button,.op{background:none;border:1px solid var(--ln);color:var(--tx);border-radius:10px;padding:6px 12px;min-height:44px}nav button.on{border-color:var(--amb);background:var(--amb);color:#17171e}
+h1{font:800 clamp(1.7rem,4.6vw,2.6rem)/1.15 Sora;margin:36px 0 8px;text-wrap:balance}h2{font:700 1.3rem/1.3 Sora;margin:0 0 10px}h3{font:700 1.08rem/1.3 Sora;margin:0 0 6px}a{color:var(--link)}
+.c{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:22px;margin:20px 0}.m{color:var(--mut);font-size:.95rem;margin:.3em 0 1em}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;align-items:end}label{font-weight:600;display:block}
+input[type=text],input[type=number],select,textarea{width:100%;font:inherit;padding:10px;border-radius:10px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);margin-top:6px;min-height:46px}textarea{resize:none;overflow:hidden;line-height:1.45}
+.t{border-top:1px solid var(--ln);padding:16px 0}.t .l1{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:end}.t .l2{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:12px;margin-top:10px;align-items:center}
+.ck{display:flex;gap:10px;align-items:center;font-weight:400;font-size:.95rem;min-height:44px}.ck input{width:22px;height:22px;accent-color:var(--amb);flex:none}.t select{margin:0;font-size:.95rem}
+.sel{display:inline-block;margin-top:8px;font-weight:600;font-size:.92rem}.sel::before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;background:currentColor;margin-right:8px}
+.k-cliente{color:var(--c1)}.k-empresa{color:var(--c2)}.k-assina{color:var(--c3)}.k-gente{color:var(--c4)}
+#v{font:800 clamp(1.2rem,3.4vw,1.65rem)/1.3 Sora;margin:0 0 16px}.barra{display:flex;height:22px;border-radius:8px;overflow:hidden;gap:2px;margin-bottom:18px}.barra i{background:currentColor}
+.q{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;padding:12px 0;border-top:1px solid var(--ln)}.q b{font:800 1.7rem/1 Sora;grid-row:span 2;min-width:1.3em}.q span{color:var(--tx);font-weight:600}.q p{margin:0;color:var(--mut);font-size:.95rem}
+.passo{border-left:4px solid var(--amb);padding-left:16px;margin-top:18px}.passo p{margin:.2em 0 .9em}.r{font-weight:600;margin:14px 0 4px}
+.btn{background:var(--amb);color:#17171e;border:0;border-radius:12px;padding:12px 20px;font-weight:700;min-height:48px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border:1px solid var(--ln);border-radius:12px;padding:16px;font:14px/1.6 ui-monospace,monospace}
+footer{text-align:center;color:var(--mut);padding:20px 20px 50px}:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+@media(max-width:700px){.t .l2{grid-template-columns:1fr;gap:4px}.c{padding:18px 16px}nav .e{flex-basis:0}}
+</style>
+</head>
+<body>
+<nav><a id="volta" data-t="volta" href="../guia/"></a><span class="e"></span><a href="https://inema.club" target="_blank" rel="noopener" style="color:var(--sky)">INEMA.CLUB</a>-<a href="https://inema.pro" target="_blank" rel="noopener" style="color:var(--pro)">PRO</a>
+<button data-l="pt">PT</button><button data-l="en">EN</button><button data-l="es">ES</button><button id="tema">☀️</button></nav>
+<main>
+<h1 data-t="h1"></h1><p class="m" data-t="sub"></p>
+<div class="c"><label><h2 data-t="p1"></h2><select id="curso"></select></label></div>
+<div class="c"><h2 data-t="p2"></h2><p class="m" data-t="p2d"></p><div id="lista"></div><button class="op" id="mais" data-t="mais"></button></div>
+<div class="c" id="res" aria-live="polite"><h2 data-t="p3"></h2><p id="v"></p><div class="barra" id="barra" aria-hidden="true"></div><div id="quadro"></div></div>
+<div class="c"><h2 data-t="p4"></h2><label><span data-t="p4d"></span><select id="degrau"></select></label><div class="passo" id="passo"></div></div>
+<div class="c" id="contas"><h2 data-t="p5"></h2><p class="m" data-t="p5d"></p>
+<h3 data-t="robo"></h3><div class="g" id="g1"></div><p class="r" id="rr"></p><p class="m" id="re"></p>
+<h3 data-t="prof" style="margin-top:26px"></h3><div class="g" id="g2"></div><p class="r" id="pr"></p><p class="m" id="pe"></p></div>
+<div class="c"><h2 data-t="p6"></h2><p class="m" data-t="p6d"></p><button class="btn" id="copiar" data-t="copiar"></button> <span id="aviso" role="status"></span><pre id="txt"></pre></div>
+<p class="m" data-t="nota"></p>
+</main>
+<footer><span data-t="fim"></span> <a href="https://inema.club">inema.club</a></footer>
+<script src="nucleo.js"></script><script src="textos.js"></script>
+<script>
+const $ = s => document.querySelector(s), R = RaioX, LOC = { pt: 'pt-BR', en: 'en-US', es: 'es-419' };
+const guarda = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} }, le = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+const q = new URLSearchParams(location.search);
+let L = [q.get('l'), (document.referrer.match(/\/guia\/(en|es)\//) || [])[1], /\/guia\/($|index|[?#])/.test(document.referrer) ? 'pt' : '', le('u2030-l'), navigator.language.slice(0, 2)].find(x => TEXTOS[x]) || 'pt';
+let curso = q.get('curso'), degrau = 1, tarefas = [];
+const T = () => TEXTOS[L], U = k => T().ui[k], poe = (s, o) => s.replace(/\{(\w+)\}/g, (m, k) => k in o ? o[k] : m);
+const el = (n, a = {}, ...f) => { const e = document.createElement(n); for (const k in a) k in e ? e[k] = a[k] : e.setAttribute(k, a[k]); e.append(...f); return e; };
+const fmt = (n, d = 0) => n.toLocaleString(LOC[L], { minimumFractionDigits: d, maximumFractionDigits: d });
+// tarefa de fábrica guarda a posição (i) para mudar de idioma; a que a pessoa escreve fica como está
+const carrega = id => { const c = TEXTOS.pt.cursos.find(x => x.id === id); curso = c ? id : 'outra'; tarefas = c ? c.tarefas.map((t, i) => ({ i, nome: '', cliente: !!t[1], empresa: !!t[2], trava: t[3] })) : [{ nome: '', cliente: false, empresa: false, trava: '' }]; };
+const nome = t => 'i' in t ? T().cursos.find(c => c.id === curso).tarefas[t.i][0] : t.nome;
+const vivas = () => tarefas.map(t => ({ ...t, nome: nome(t) }));
+const G1 = { r_pessoa: 5000, r_hp: 176, r_robo: 2500, r_hr: 480, r_ap: 60 }, G2 = { f_hoje: 100000, f_vezes: 5, f_dem: 50 };
+
+const alto = e => { e.style.height = 'auto'; e.style.height = e.scrollHeight + 2 + 'px'; };
+addEventListener('resize', () => document.querySelectorAll('.t textarea').forEach(alto));
+function lista() {
+  const b = $('#lista'); b.textContent = '';
+  tarefas.forEach((t, n) => {
+    const k = el('span', { className: 'sel' });
+    const marca = () => { const c = R.classe(t); k.className = 'sel k-' + c; k.textContent = U('c_' + c); };
+    const caixa = c => el('label', { className: 'ck' }, el('input', { type: 'checkbox', checked: t[c], onchange: e => { t[c] = e.target.checked; marca(); saida(); } }), U(c));
+    const s = el('select', { ariaLabel: U('trava'), onchange: e => { t.trava = e.target.value; marca(); saida(); } }, ...R.TRAVAS.map(v => el('option', { value: v }, U('t_' + v)))); s.value = t.trava;
+    marca();
+    b.append(el('div', { className: 't' },
+      el('div', { className: 'l1' }, el('label', {}, U('tarefa') + ' ' + (n + 1), el('textarea', { rows: 1, maxLength: 120, value: nome(t), oninput: e => { delete t.i; t.nome = e.target.value.replace(/\n/g, ' '); alto(e.target); saida(); } })),
+        el('button', { className: 'op', ariaLabel: U('tirar') + ' ' + (n + 1), onclick: () => { tarefas.splice(n, 1); lista(); saida(); $('#mais').focus(); } }, U('tirar'))),
+      el('div', { className: 'l2' }, caixa('cliente'), caixa('empresa'), el('label', { className: 'm', style: 'margin:0' }, U('trava'), s)), k));
+  });
+  b.querySelectorAll('textarea').forEach(alto);
+}
+function saida() {
+  const v = vivas(), r = R.resumo(v), bar = $('#barra'), qd = $('#quadro'); bar.textContent = ''; qd.textContent = '';
+  $('#v').textContent = r.nivel ? poe(U('v_' + r.nivel), { x: r.saem, n: r.n }) : U('vazio');
+  if (r.nivel) for (const c of R.CLASSES) { const n = r.contagem[c]; if (!n) continue;
+    bar.append(el('i', { className: 'k-' + c, style: 'flex:' + n })); qd.append(el('div', { className: 'q k-' + c }, el('b', {}, String(n)), el('span', {}, U('c_' + c)), el('p', {}, U('a_' + c)))); }
+  const d = T().degraus[degrau], p = $('#passo'); p.textContent = '';
+  p.append(el('h3', {}, d.foco), el('p', { className: 'r' }, U('prazo')), el('p', {}, d.projeto), el('p', { className: 'r' }, U('prova')), el('p', {}, d.prova));
+  const o = $('#curso').selectedOptions[0];
+  $('#txt').textContent = poe(U('prompt'), { curso: o ? o.textContent : '', degrau: d.nome, lista: v.filter(t => t.nome.trim()).map(t => '- ' + t.nome.trim() + ': ' + U('c_' + R.classe(t))).join('\n') || '-' });
+}
+function campos(id, G, f) { const g = $(id); g.textContent = ''; for (const k in G) g.append(el('label', {}, U(k), el('input', { type: 'number', min: k === 'f_dem' ? -100 : 0, step: 'any', inputMode: 'decimal', value: G[k], oninput: e => { G[k] = e.target.value; f(); } }))); f(); }
+function contaRobo() { const r = R.robo({ pessoa: G1.r_pessoa, horasPessoa: G1.r_hp, robo: G1.r_robo, horasRobo: G1.r_hr, rende: G1.r_ap });
+  $('#rr').textContent = r ? poe(U('r_res'), { p: fmt(r.pessoa, 2), r: fmt(r.robo, 2) }) : '—'; $('#re').textContent = r ? (r.empate > 100 ? U('r_nunca') : poe(U('r_emp'), { e: fmt(r.empate) })) : ''; }
+function contaProf() { const r = R.profissao({ hoje: G2.f_hoje, vezes: G2.f_vezes, cresce: G2.f_dem }); if (!r) { $('#pr').textContent = '—'; $('#pe').textContent = ''; return; }
+  const x = Math.round(r.muda); $('#pr').textContent = poe(U('f_res'), { n: fmt(r.precisa), s: x < 0 ? poe(U('f_menos'), { x: fmt(-x) }) : x > 0 ? poe(U('f_mais'), { x: fmt(x) }) : U('f_igual') }); $('#pe').textContent = r.empate > 0 ? poe(U('f_emp'), { e: fmt(r.empate) }) : ''; }
+function tudo() {
+  document.documentElement.lang = LOC[L]; document.title = U('titulo') + ' — ' + U('volta').slice(2);
+  document.querySelectorAll('[data-t]').forEach(e => e.textContent = U(e.dataset.t)); document.querySelectorAll('[data-l]').forEach(b => { b.classList.toggle('on', b.dataset.l === L); b.setAttribute('aria-pressed', b.dataset.l === L); });
+  $('#volta').href = '../guia/' + (L === 'pt' ? '' : L + '/'); $('#tema').setAttribute('aria-label', U('tema')); $('#aviso').textContent = '';
+  const c = $('#curso'); c.textContent = ''; T().cursos.forEach(x => c.append(el('option', { value: x.id }, x.nome))); c.append(el('option', { value: 'outra' }, U('outra'))); c.value = curso;
+  const d = $('#degrau'); d.textContent = ''; T().degraus.forEach((x, i) => d.append(el('option', { value: i }, x.id + ' · ' + x.nome))); d.value = degrau;
+  lista(); saida(); campos('#g1', G1, contaRobo); campos('#g2', G2, contaProf);
+}
+$('#curso').onchange = e => { carrega(e.target.value); lista(); saida(); };
+$('#degrau').onchange = e => { degrau = +e.target.value; saida(); };
+$('#mais').onclick = () => { tarefas.push({ nome: '', cliente: false, empresa: false, trava: '' }); lista(); saida(); $('#lista').lastChild.querySelector('textarea').focus(); };
+document.querySelectorAll('[data-l]').forEach(b => b.onclick = () => { L = b.dataset.l; guarda('u2030-l', L); tudo(); });
+const tema = c => { document.body.classList.toggle('light', c); $('#tema').textContent = c ? '🌙' : '☀️'; }; tema(le('theme') === 'light');
+$('#tema').onclick = () => { const c = !document.body.classList.contains('light'); tema(c); guarda('theme', c ? 'light' : 'dark'); };
+$('#copiar').onclick = async () => { let ok = true; try { await navigator.clipboard.writeText($('#txt').textContent); } catch (e) { const s = getSelection(), r = document.createRange(); r.selectNodeContents($('#txt')); s.removeAllRanges(); s.addRange(r); ok = document.execCommand('copy'); } $('#aviso').textContent = U(ok ? 'copiado' : 'falhou'); };
+carrega(curso || 'administracao'); tudo();
+</script>
+</body>
+</html>
