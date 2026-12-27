@@ -16,6 +16,8 @@ Full guide: **https://inematds.github.io/universidade-2030/guia/en/** · Career 
 
 🎬 Video: [What happens when your client has AI too? Why they will still call you](https://www.youtube.com/watch?v=ZKEQCc17i40) (3 min 55 s, in Portuguese)
 
+🎬 Video: [Your client has AI too: get the free X-ray of your profession](https://www.youtube.com/watch?v=Zuu9cFXK4Xk) (Short, 46 s, in Portuguese)
+
 ## Ask your AI to do it with you
 
 ```

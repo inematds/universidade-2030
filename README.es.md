@@ -16,6 +16,8 @@ Guía completa: **https://inematds.github.io/universidade-2030/guia/es/** · Rad
 
 🎬 Video: [¿Y cuando el cliente también tenga IA? Por qué te seguirá llamando](https://www.youtube.com/watch?v=ZKEQCc17i40) (3 min 55 s, en portugués)
 
+🎬 Video: [Tu cliente también tiene IA: haz la radiografía gratis de tu profesión](https://www.youtube.com/watch?v=Zuu9cFXK4Xk) (Short, 46 s, en portugués)
+
 ## Pídele a tu IA que lo haga contigo
 
 ```

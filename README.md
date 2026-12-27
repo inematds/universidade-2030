@@ -16,6 +16,8 @@ Guia completo: **https://inematds.github.io/universidade-2030/guia/** · Raio-X 
 
 🎬 Vídeo: [E quando o cliente também tiver IA? Por que ele ainda vai chamar você](https://www.youtube.com/watch?v=ZKEQCc17i40) (3 min 55 s)
 
+🎬 Vídeo: [Seu cliente também tem IA: faça o raio-x grátis da sua profissão](https://www.youtube.com/watch?v=Zuu9cFXK4Xk) (Short, 46 s)
+
 ## Peça para a sua IA fazer com você
 
 ```
