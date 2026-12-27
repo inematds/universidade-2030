@@ -18,6 +18,8 @@ Full guide: **https://inematds.github.io/universidade-2030/guia/en/** · Career 
 
 🎬 Video: [Your client has AI too: get the free X-ray of your profession](https://www.youtube.com/watch?v=Zuu9cFXK4Xk) (Short, 46 s, in Portuguese)
 
+🎬 Video: [A humanoid robot for R$5 an hour? Do the math: there is a catch](https://www.youtube.com/watch?v=DWPVv0yf-bc) (Short, 58 s, in Portuguese)
+
 ## Ask your AI to do it with you
 
 ```

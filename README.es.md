@@ -18,6 +18,8 @@ Guía completa: **https://inematds.github.io/universidade-2030/guia/es/** · Rad
 
 🎬 Video: [Tu cliente también tiene IA: haz la radiografía gratis de tu profesión](https://www.youtube.com/watch?v=Zuu9cFXK4Xk) (Short, 46 s, en portugués)
 
+🎬 Video: [¿Un robot humanoide por R$ 5 la hora? Haz la cuenta: tiene trampa](https://www.youtube.com/watch?v=DWPVv0yf-bc) (Short, 58 s, en portugués)
+
 ## Pídele a tu IA que lo haga contigo
 
 ```

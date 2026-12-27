@@ -18,6 +18,8 @@ Guia completo: **https://inematds.github.io/universidade-2030/guia/** · Raio-X 
 
 🎬 Vídeo: [Seu cliente também tem IA: faça o raio-x grátis da sua profissão](https://www.youtube.com/watch?v=Zuu9cFXK4Xk) (Short, 46 s)
 
+🎬 Vídeo: [Robô humanoide por R$ 5 a hora? Faça a conta: tem uma pegadinha](https://www.youtube.com/watch?v=DWPVv0yf-bc) (Short, 58 s)
+
 ## Peça para a sua IA fazer com você
 
 ```
