@@ -20,6 +20,8 @@ Full guide: **https://inematds.github.io/universidade-2030/guia/en/** · Career 
 
 🎬 Video: [A humanoid robot for R$5 an hour? Do the math: there is a catch](https://www.youtube.com/watch?v=DWPVv0yf-bc) (Short, 58 s, in Portuguese)
 
+🎬 Video: [Graduating in 2030 without a profession? What to look at before choosing a college](https://www.youtube.com/watch?v=ByAdbNBdHAk) (3 min 27 s, in Portuguese)
+
 ## Ask your AI to do it with you
 
 ```

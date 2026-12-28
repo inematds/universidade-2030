@@ -20,6 +20,8 @@ Guía completa: **https://inematds.github.io/universidade-2030/guia/es/** · Rad
 
 🎬 Video: [¿Un robot humanoide por R$ 5 la hora? Haz la cuenta: tiene trampa](https://www.youtube.com/watch?v=DWPVv0yf-bc) (Short, 58 s, en portugués)
 
+🎬 Video: [¿Graduado en 2030, sin profesión? Qué mirar antes de elegir la universidad](https://www.youtube.com/watch?v=ByAdbNBdHAk) (3 min 27 s, en portugués)
+
 ## Pídele a tu IA que lo haga contigo
 
 ```

@@ -20,6 +20,8 @@ Guia completo: **https://inematds.github.io/universidade-2030/guia/** · Raio-X 
 
 🎬 Vídeo: [Robô humanoide por R$ 5 a hora? Faça a conta: tem uma pegadinha](https://www.youtube.com/watch?v=DWPVv0yf-bc) (Short, 58 s)
 
+🎬 Vídeo: [Formado em 2030, sem profissão? O que olhar antes de escolher a faculdade](https://www.youtube.com/watch?v=ByAdbNBdHAk) (3 min 27 s)
+
 ## Peça para a sua IA fazer com você
 
 ```
