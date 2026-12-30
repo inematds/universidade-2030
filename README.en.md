@@ -22,6 +22,8 @@ Full guide: **https://inematds.github.io/universidade-2030/guia/en/** · Career 
 
 🎬 Video: [Graduating in 2030 without a profession? What to look at before choosing a college](https://www.youtube.com/watch?v=ByAdbNBdHAk) (3 min 27 s, in Portuguese)
 
+🎬 Video: [Before paying your child's tuition, ask the college this](https://www.youtube.com/watch?v=sX_9cmm5j9I) (Short, 51 s, in Portuguese)
+
 ## Ask your AI to do it with you
 
 ```

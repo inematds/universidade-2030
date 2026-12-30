@@ -22,6 +22,8 @@ Guia completo: **https://inematds.github.io/universidade-2030/guia/** · Raio-X 
 
 🎬 Vídeo: [Formado em 2030, sem profissão? O que olhar antes de escolher a faculdade](https://www.youtube.com/watch?v=ByAdbNBdHAk) (3 min 27 s)
 
+🎬 Vídeo: [Antes de pagar a matrícula do seu filho, pergunte isto à faculdade](https://www.youtube.com/watch?v=sX_9cmm5j9I) (Short, 51 s)
+
 ## Peça para a sua IA fazer com você
 
 ```

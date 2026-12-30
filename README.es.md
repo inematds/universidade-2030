@@ -22,6 +22,8 @@ Guía completa: **https://inematds.github.io/universidade-2030/guia/es/** · Rad
 
 🎬 Video: [¿Graduado en 2030, sin profesión? Qué mirar antes de elegir la universidad](https://www.youtube.com/watch?v=ByAdbNBdHAk) (3 min 27 s, en portugués)
 
+🎬 Video: [Antes de pagar la matrícula de tu hijo, pregúntale esto a la universidad](https://www.youtube.com/watch?v=sX_9cmm5j9I) (Short, 51 s, en portugués)
+
 ## Pídele a tu IA que lo haga contigo
 
 ```
