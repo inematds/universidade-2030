@@ -24,6 +24,8 @@ Guía completa: **https://inematds.github.io/universidade-2030/guia/es/** · Rad
 
 🎬 Video: [Antes de pagar la matrícula de tu hijo, pregúntale esto a la universidad](https://www.youtube.com/watch?v=sX_9cmm5j9I) (Short, 51 s, en portugués)
 
+🎬 Video: [¿Pagarás la universidad de tu hijo hasta 2030? El título solo no basta](https://www.youtube.com/watch?v=zh9keB46o1c) (Short, 51 s, en portugués)
+
 ## Pídele a tu IA que lo haga contigo
 
 ```

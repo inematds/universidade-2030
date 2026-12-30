@@ -24,6 +24,8 @@ Guia completo: **https://inematds.github.io/universidade-2030/guia/** · Raio-X 
 
 🎬 Vídeo: [Antes de pagar a matrícula do seu filho, pergunte isto à faculdade](https://www.youtube.com/watch?v=sX_9cmm5j9I) (Short, 51 s)
 
+🎬 Vídeo: [Vai pagar a faculdade do seu filho até 2030? Só o diploma não segura](https://www.youtube.com/watch?v=zh9keB46o1c) (Short, 51 s)
+
 ## Peça para a sua IA fazer com você
 
 ```

@@ -24,6 +24,8 @@ Full guide: **https://inematds.github.io/universidade-2030/guia/en/** · Career 
 
 🎬 Video: [Before paying your child's tuition, ask the college this](https://www.youtube.com/watch?v=sX_9cmm5j9I) (Short, 51 s, in Portuguese)
 
+🎬 Video: [Paying for your kid's college through 2030? A degree alone won't cut it](https://www.youtube.com/watch?v=zh9keB46o1c) (Short, 51 s, in Portuguese)
+
 ## Ask your AI to do it with you
 
 ```
